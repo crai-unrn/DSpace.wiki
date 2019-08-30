@@ -15,9 +15,9 @@ RID-UNRN está basado en los fundamentos filosóficos del acceso abierto y promu
    - Pluralidad
 
 El RID-UNRN adhiere a la Iniciativa de Acceso Abierto, que sustenta el principio de la libre disposición de la información.
-
-![ Acceso Abierto](https://rid.unrn.edu.ar/jspui/image/logo-acceso-abierto.jpeg)
-
+<p align="center">
+<img src="https://rid.unrn.edu.ar/jspui/image/logo-acceso-abierto.jpeg" alt="Acceso Abierto">
+</p>
  ##### **¿Cómo está organizado el RID-UNRN?**
 
 
