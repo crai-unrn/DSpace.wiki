@@ -44,6 +44,3 @@ Su contenido está organizado en comunidades y colecciones, según la tipología
 
    - Tesis y Trabajos Finales: tesis de grado, tesis de maestría, tesis doctorales, seminarios finales de grado, trabajos finales, trabajos finales integradores.
 
-
-
-
