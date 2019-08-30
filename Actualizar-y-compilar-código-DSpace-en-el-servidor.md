@@ -2,7 +2,7 @@
 
 #### 1- Abrir la consola
 ```sh
-ssh root@10.114.80.13
+ssh root@ip_del_servidor
  ```
 #### 2- Cambiar de usuario (IMPORTANTE)
 ```sh
