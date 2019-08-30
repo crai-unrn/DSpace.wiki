@@ -18,9 +18,8 @@ El RID-UNRN adhiere a la Iniciativa de Acceso Abierto, que sustenta el principio
 <p align="center">
 <img src="https://rid.unrn.edu.ar/jspui/image/logo-acceso-abierto.jpeg" alt="Acceso Abierto">
 </p>
- ##### **¿Cómo está organizado el RID-UNRN?**
 
-
+##### **¿Cómo está organizado el RID-UNRN?**
 Su contenido está organizado en comunidades y colecciones, según la tipología, origen y objeto de los documentos:
 
    - Congresos y jornadas: actas de congreso, comunicación de congreso, comunicación no publicada en actas de congreso, ponencia, póster de congreso (publicado), póster no publicado en actas de congreso.
