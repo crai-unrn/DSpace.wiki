@@ -15,7 +15,7 @@ cd /var/dspace/source/DSpace
 ```sh
 find -not -user dspace -or -not -group dspace
 ```
-**_NOTA: si encuentra algun archivo, se deberá hacer un chown para cambiar la propiedad de dichos archivos al usuario dspace. Esto se debe a que cuando se compila el software, se hace con un usuario distinto al de dspace._**
+> **NOTA:** si encuentra algun archivo, se deberá hacer un chown para cambiar la propiedad de dichos archivos al usuario dspace. Esto se debe a que cuando se compila el software, se hace con un usuario distinto al de dspace.
 #### 5- Actualizar repositorio
 ```sh
 git pull origin master-unrn2
