@@ -195,7 +195,7 @@ psql dspace < dspace-2019-04-05.sql
 > Nota: si presenta algún tipo de error por constraint de base de datos o similar, podemos eliminar la base de datos y volver a crearla. Una vez realizado estos pasos, volvemos a realizar la importación del dump.
 
 ```sh
-drop -h localhost -U dspace dspace
+dropdb -h localhost -U dspace dspace
 sudo createdb -h 127.0.0.1 -U dspace -E UNICODE dspace (password: dspace)
 sudo psql -h 127.0.0.1 -U dspace dspace < dspace-dump-2019-04-05.sql
 ```
