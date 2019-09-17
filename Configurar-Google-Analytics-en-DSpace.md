@@ -1,4 +1,4 @@
-# Configuración de Google Analytics en Dspace
+### Configuración de Google Analytics en Dspace
 En resumen, Google Analytics es una herramienta de análisis web gratuita que nos facilita datos e informes sobre todo lo que pasa en nuestra página web: visitantes, usuarios únicos, conversiones, duración de las visitas, duración de las sesiones, cómo han llegado a nuestra web, entre otras.
 
 A partir de la versión 5.0 de DSpace, también es posible exponer los datos de Google Analytics registrados en DSpace. Actualmente, esto solo está disponible para aquellos sitios que usan temas basados en el tema Mirage2 de XMLUI, pero se espera que un mayor desarrollo resulte en que esté disponible para otros temas de XMLUI y para JSPUI. Los datos se recuperan de Google mediante la API de informes de Google Analytics v3. Esta función está desactivada de forma predeterminada. Para habilitarla, siga las instrucciones a continuación:
