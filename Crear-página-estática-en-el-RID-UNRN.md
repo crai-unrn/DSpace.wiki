@@ -87,3 +87,5 @@ Luego, mapeamos el servlet con la la URL de página que queremos utilizar
 ```
 
 ### Compilar el código
+
+Fuente: https://wiki.duraspace.org/display/DSDOC5x/Application+Layer
