@@ -1,4 +1,4 @@
-# Altmetrics = las otras métricas 
+### Altmetrics = las otras métricas 
 
 Por altmetrics (alt-metrics) se conoce a un conjunto de métricas usadas para medir los diferentes impactos de la investigación más allá de las métricas tradicionales de la producción científica. Se trata de una serie de indicadores derivados en muchos casos de herramientas de la web social, que se generan a partir de las interacciones de los usuarios en los espacios web con los materiales generados por los investigadores.
 
