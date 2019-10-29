@@ -1,4 +1,4 @@
-[Inicio](https://github.com/crai-unrn/DSpace/wiki)
+**[Inicio](https://github.com/crai-unrn/DSpace/wiki)**
 
 Repositorio Institucional de la UNRN
  * Definición
