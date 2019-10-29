@@ -2,7 +2,7 @@
 
 #### RID-UNRN - Repositorio Digital Institucional 
 
-##### **¿Que es el RID-UNRN?**
+##### ¿Que es el RID-UNRN?
 
 **RID-UNRN**, el Repositorio Institucional Digital de la Universidad Nacional de Río Negro, tiene como objetivos, reunir, archivar y preservar la producción intelectual resultante de la actividad académica e investigadora de nuestra comunidad universitaria, en formato digital, y ofrecer acceso abierto a dicha producción. La colección abarca tesis de grado y posgrado, artículos de revistas, libros y capítulos, documentos de trabajo, preprints, actas de congresos, etc.
 
