@@ -1,6 +1,6 @@
 **[Inicio](https://github.com/crai-unrn/DSpace/wiki)**
 
-Repositorio Institucional de la UNRN
+**[Repositorio Institucional de la UNRN](https://github.com/crai-unrn/DSpace/wiki/Repositorio-Institucional-Digital-de-la-UNRN)**
 
 DSpace 6.3
  * Arquitectura de la versión 6.3
