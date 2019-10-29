@@ -7,16 +7,4 @@ DSpace 6.3
  * Instalación de ambientes de pruebas
    * Ubuntu 18.04
    * Windows 10
- * Organización de DSpace
-   * Comunidades y colecciones
-   * Gestión de usuarios
-   * Metadatos
-   * Publicación
-   * Flujo de trabajo
-   * Consultas
-   * Difusión
-     * Alertas
-     * RSS
-     * OAI
-   * Preservación
-   * Estadísticas
+ * [Organización de DSpace](https://github.com/crai-unrn/DSpace/wiki/Organizaci%C3%B3n-DSpace)
