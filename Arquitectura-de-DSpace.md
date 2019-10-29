@@ -11,7 +11,7 @@ DSpace es un proyecto Maven escrito mayoritariamente en el lenguaje de programac
     * [Authority Managment](#authority-managment)
     * [Authorization](#authorization)
       * [Resource Policy](#resource-policy)
-      * [Grupos Anonymous, Administrator y SEDICI-ADMIN](#grupos-anonymous-administrator-y-sedici-admin)
+      * [Grupos Anonymous y Administrator](#grupos-anonymous-y-administrator)
     * [Internacionalización](#internacionalización)
     * [Submission y Workflow](#submission-y-workflow)
     * [Google-analytics](#google-analytics)
@@ -243,3 +243,6 @@ A través del interfaz CLI de DSpace se pueden ejecutar diversas operaciones de 
 La CLI de DSpace es utilizada en combinación con las cronjobs del sistema para que periódicamente se ejecuten tareas de mantenimiento automáticas.
 
 Para una guía completa de todas las operaciones posibles a ejecutar desde línea de comandos, leer la [documentación oficial](https://wiki.duraspace.org/display/DSDOC6x/Command+Line+Operations) en DSpace.
+
+
+FUENTE: https://github.com/sedici/DSpace/wiki/Arquitectura
