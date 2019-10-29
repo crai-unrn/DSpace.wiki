@@ -72,3 +72,5 @@ máximo de noticias visualizadas, el formato RSS (se recomienda 1.0 y o/2.0) y l
 #### OAI
 Open Archives Initiatives Protocol for Metadata Harvesting (OAI-PMH) es un mecanismo de interoperabilidad entre repositorios. De este modo, los registros están disponibles para que los metadatos asociados a los objetos 
 puedan ser recopilados (harvesting) por todo tipo de recolectores como, por ejemplo, Driver, OpenAIRE o [SNRD](http://repositoriosdigitales.mincyt.gob.ar/vufind/).
+
+FUENTE: http://bid.ub.edu/20rodri2.htm
