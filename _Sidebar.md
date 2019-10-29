@@ -1,8 +1,6 @@
 **[Inicio](https://github.com/crai-unrn/DSpace/wiki)**
 
 Repositorio Institucional de la UNRN
- * Definición
- * Organización
 
 DSpace 6.3
  * Arquitectura de la versión 6.3
