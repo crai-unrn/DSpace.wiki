@@ -1,6 +1,26 @@
 > IMPORTANTE: El SEDICI de la Universidad Nacional de la Plata aconseja utilizar la versión 6.3 de DSpace en lugar de la 6.0, ya que, a esta última, la consideran muy vieja y con muchísimos problemas de funcionamiento y, quizás, algunos de seguridad.
 
 ***
+## Índice
+* [Para tener en cuenta](#para-tener-en-cuenta)
+  * [Actualización de la estructura de base de datos automatizada](#actualización-de-la-estructura-de-base-de-datos-automatizada)
+  * [Re-indexar automáticamente todo el contenido](#re-indexar-automáticamente-todo-el-contenido)
+  * [Probar el proceso de actualización](#probar-el-proceso-de-actualización)
+* [Requisitos mínimos para migrar a DSpace 6.3](#requisitos-mínimos-para-migrar-a-dspace-63)
+* [Cambios significativos de DSpace 6.3](#cambios-significativos-de-dspace-63)
+  * [Cambio del archivo buil.properties por local.cfg](#cambio-del-archivo-builproperties-por-localcfg)
+  * [Cita en PDF](#cita-en-pdf)
+  * [Eliminación de Legacy Search Engine y Legay Browse System](#eliminación-de-legacy-search-engine-y-legay-browse-system)
+  * [Eliminación del soporte con SRB](#eliminación-del-soporte-con-srb)
+  * [Grupos de usuarios](#grupos-de-usuarios)
+  * [Generación de miniaturas](#generación-de-miniaturas)
+  * [Creación de handles](#creación-de-handles)
+  * [Estadísticas de uso de Elasticsearch](#estadísticas-de-uso-de-elasticsearch)
+* [Pasos para migrar a DSpace 6.3](#pasos-para-migrar-a-dspace-63)
+* [Solución y Errores encontrados](#solución-y-errores-encontrados)
+  * [Pasos del RID para migrar DSpace](#pasos-del-rid-para-migrar-dspace)
+  * [Errores en la compilación](#errores-en-la-compilación)
+
 ## Para tener en cuenta
 ### Actualización de la estructura de base de datos automatizada
 Las migraciones de datos ahora están AUTOMATIZADAS (usando FlywayDB). Esto significa que no se necesita ejecutar manualmente scripts SQL. En cambio, la primera vez que ejecute DSpace, actualizará automáticamente la estructura de su base de datos (según sea necesario) y migrará todos sus datos para que sean compatibles con la versión instalada de DSpace.
