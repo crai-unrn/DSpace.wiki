@@ -5,8 +5,9 @@ Fuente: https://wiki.duraspace.org/display/DSPACE/Installing+DSpace+on+Windows
 #### Entorno de trabajo
 1. Instalar git
 2. Instalar gitKraken
-3. Clonar el repositorio: https://github.com/crai-unrn/DSpace
-4. Instalar VsCode
+3. Instalar Cmder
+4. Clonar el repositorio: https://github.com/crai-unrn/DSpace
+5. Instalar VsCode
 
 #### Entorno de desarrollo
 1. Instalar java JDK8u201 x64
