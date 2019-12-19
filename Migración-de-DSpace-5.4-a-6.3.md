@@ -133,3 +133,40 @@ A partir de DSpace 5 (y superior), el código de DSpace actualizará automática
 Probar lo siguiente:
 * **Actualización de la base de datos**: si se obvió la actualización manualmente su base de datos en el paso anterior, la base de datos se actualizará automáticamente a la última versión. Esto puede llevar algo de tiempo (segundos a minutos), dependiendo del tamaño del RID, etc. Verificar el registro de DSpace (`[dspace]/log/dspace.log.[Date]`) para obtener información sobre su estado.
 * **Re-indexación de todo el contenido para búsqueda/exploración**: al actualizar la base de datos, todo el contenido de nuestro DSpace se volverá a indexar automáticamente para la búsqueda/exploración. Como el proceso puede llevar algo de tiempo (minutos a horas), se realiza en segundo plano; mientras tanto, DSpace puede usarse a medida que el índice se llena gradualmente. Tener en cuenta que no todo el contenido será visible hasta que se complete el proceso de indexación. Nuevamente, podemos revisar el registro de DSpace (`[dspace]/log/dspace.log.[Date]`) para obtener información sobre su estado.
+
+### 14. Push de la rama creada para la migración
+Realizar un push de la rama _merge-con-ds63_.
+
+### 15. Deploy en producción
+Una vez resuelto todos los conflictos y realizado el test exhaustivo, se deberá llevar a un entorno de producción. Para ello, se deberán realizar todas las tareas que conlleven la base de datos.
+
+### 16. Verificar las tareas Cron y Scheduler
+En versiones recientes de DSpace, algunos de los nombres de los scripts han cambiado.
+
+Fuente: https://wiki.duraspace.org/display/DSDOC6x/Upgrading+DSpace
+
+### Solución y Errores encontrados
+#### 1. Crear la rama en la que vamos a trabajar denominada según la versión elegida
+   ```sh
+   git checkout -b merge-con-ds63
+   ```
+#### 2. Recuperar los commits de upstream
+Hacer un fetch del repositorio de Dspace global
+```sh
+git fetch upstream
+```
+Si el comando falla o tira el siguiente error **fatal: 'upstream' does not appear to be a git repository**, es porque no se encuentra agregado al fetch.
+Corroborar el fetch con el siguiente comando:
+```sh
+git remote -v
+```
+Si no se encuentra, agregarlo de la siguiente manera:
+```sh
+git remote add upstream https://github.com/DSpace/DSpace.git
+```
+Verificar
+```sh
+git remote -v
+```
+
+Fuente: https://github.com/Esri/developer-support/wiki/Setting-the-upstream-for-a-fork
