@@ -77,4 +77,59 @@ Realizar una copia de seguridad completa del sistema que incluya:
   * `[dspace]/solr/statistics`
 
 ### 2. Actualizar los requisitos del servidor
-Como se mencionó anteriormente, DSpace 6.3 cuenta con requisitos mínimos de sistema. Ver sección [Requisitos mínimos para migrar a DSpace 6.3](#requisitos-mínimos-para-migrar-a-dspace-6.3).
+Como se mencionó anteriormente, DSpace 6.3 cuenta con requisitos mínimos de sistema. Ver sección [Requisitos mínimos para migrar a DSpace 6.3](#requisitos-mínimos-para-migrar-a-dspace-63).
+
+### 3. Asegurarse de que la base de datos sea compatible
+PostgreSQL 9.4 o superior (con la extensión [pgcrypto](https://www.postgresql.org/docs/9.4/pgcrypto.html) instalada).
+
+### 4. Crear MR para DSpace 6.3
+Nuestro repositorio git reside en <https://github.com/crai-unrn/DSpace> y es un fork del repositorio original <https://github.com/DSpace/DSpace>.
+La palabra fork se traduce al castellano, dentro del contexto que nos ocupa, como bifurcación. Cuando se realiza un fork de un repositorio, se hace una copia exacta en crudo (en inglés «bare») del repositorio original. Después de hacer fork se dispondrá de dos repositorios git idénticos pero con distinta URL. Estos repositorios son una copia idéntica e independientes que pueden evolucionar de forma autónoma. De hecho, los cambios que se hacen el repositorio original NO se transmiten automáticamente a la copia (fork) y viceversa.
+
+Dicho lo anterior, se deberá:
+1. Hacer un checkout de nuestra rama master (Ej: _master-unrn2_)
+2. Crear un Merge Request desde git (línea de comandos) o gihutb.
+3. Crear una rama nueva llamada `merge-con-ds63`, haciendo referencia a la versión de 6.3 de DSpace.
+
+### 5. Realizar un Merge de DSpace 6.3
+Quizás este proceso sea el más largo a la hora de migrar a DSpace 6.3.
+Debemos realizar un merge (o fusión) con el tag _dspace-6.3_ del repositorio DSpace original. Una vez hecho lo anterior, se deberá abordar en la verificación de los cambios, resolución de conflictos y otras características provenientes de un merge de tal magnitud.
+Fuente: <http://sedici.unlp.edu.ar/bitstream/handle/10915/77354/Documento_completo.pdf?sequence=2&isAllowed=y>
+
+### 6. Reemplazar el archivo build.properties
+A partir de DSpace 6.0, el archivo de configuración **build.properties** ha sido reemplazado por un archivo de configuración **local.cfg**. Por lo tanto, cualquier archivo **build.properties** antiguo (o archivos similares `[dspace-source]/*.properties`) SERÁ IGNORADO. Para obtener más información sobre las características de local.cfg, consulte la documentación de [Referencia de configuración](https://wiki.duraspace.org/display/DSDOC6x/Configuration+Reference), más precisamente la sección de [Configuración del archivo **local.cfg**](https://wiki.duraspace.org/display/DSDOC6x/Configuration+Reference#ConfigurationReference-Thelocal.cfgConfigurationPropertiesFile).
+
+### 7. Compilar DSpace
+Utilizar el comando `mvn -U clean package`. Esto permitirá instalar los paquetes de mvn, obligando a verificar las versiones faltantes y actualizar los snapshots de los repositorios remotos.
+
+### 8. Actualizar la instalación de DSpace
+Parar el servidor Tomcat y actualizar el directorio de instalación de DSpace con el nuevo código (y las librerías).
+Este proceso, actualizará automáticamente todos los índices Solr existentes (por ejemplo, para Discovery, Statistics, OAI-PMH) a la última versión. Para instancias grandes, esto puede llevar algo de tiempo, pero es importante asegurarse de que los índices sean utilizables por la última versión de DSpace.
+
+### 9. Actualizar y/o mover las configuraciones al archivo local.cfg
+Se recomienda revisar todos los cambios de configuración que existen en el directorio de configuración y sus subdirectorios. Es útil comparar las configuraciones actuales con una comprobación limpia de su versión actual para ver lo que ha personalizado. Una herramienta útil para este propósito podría ser Meld o DiffMerge.
+
+### 10. Decidir qué aplicaciones web de DSpace instalar
+DSpace viene con una variedad de aplicaciones web (en [dspace]/webapps), cada una de las cuales proporciona una _interfaz_ diferente:
+* **XMLUI**: Esta es la interfaz de usuario basada en XML, basada en Apache Cocoon. Viene con una variedad de temas listos para usar, incluidos Mirage 1 (el predeterminado) y Mirage 2 (basado en Bootstrap). Entre _xmlui_ y _jspui_, es probable que solo se necesite uno.
+* **JSPUI**: Esta es la interfaz de usuario basada en JSP, que utiliza Bootstrap.
+* **SOLR** (obligatorio): Esta es la aplicación web Apache Solr, que es utilizada por XMLUI y JSPUI (para la funcionalidad de búsqueda y exploración), así como por la interfaz OAI-PMH. Debe instalarse para admitir cualquiera de las interfaces de usuario.
+* **OAI**: Esta es la interfaz DSpace OAI y permite la recolección de metadatos y flujo de bits (archivo de contenido), compatible con los protocolos OAI-PMH (Protocolo para la recolección de metadatos) y OAI-ORE (Reutilización e intercambio de objetos)
+* **REST**: Esta es la API REST de DSpace
+* **SWORD**: Esta es la interfaz DSpace SWORDv1.
+* **SWORDv2**: Esta es la interfaz DSpace SWORDv2.
+* **RDF**: Esta es la interfaz DSpace RDF que admite datos vinculados (abiertos).
+
+> NOTA: el RID-UNRN utiliza **JSPUI** en lugar de **XMLUI**
+
+### 11. Deploy de las aplicaciones web de DSpace
+Si es necesario, copiar las aplicaciones web desde el directorio `[dspace]/webapps` al directorio `[tomcat]/webapps/`.
+
+### 12. Actualizar la base de datos
+Paso opcional, pero recomendado para actualizaciones importantes.
+A partir de DSpace 5 (y superior), el código de DSpace actualizará automáticamente la base de datos (desde cualquier versión anterior de DSpace). Por defecto, esta actualización de la base de datos se produce automáticamente cuando se reinicie Tomcat (o su contenedor de servlet). Sin embargo, si el repositorio es grande o se está actualizando varias versiones de DSpace a la vez, es posible que se deba realizar la actualización manualmente (ya que podría llevar algún tiempo, de 5 a 15 minutos aproximadamente).
+
+### 13. Reiniciar servidor Tomcat
+Probar lo siguiente:
+* **Actualización de la base de datos**: si se obvió la actualización manualmente su base de datos en el paso anterior, la base de datos se actualizará automáticamente a la última versión. Esto puede llevar algo de tiempo (segundos a minutos), dependiendo del tamaño del RID, etc. Verificar el registro de DSpace (`[dspace]/log/dspace.log.[Date]`) para obtener información sobre su estado.
+* **Re-indexación de todo el contenido para búsqueda/exploración**: al actualizar la base de datos, todo el contenido de nuestro DSpace se volverá a indexar automáticamente para la búsqueda/exploración. Como el proceso puede llevar algo de tiempo (minutos a horas), se realiza en segundo plano; mientras tanto, DSpace puede usarse a medida que el índice se llena gradualmente. Tener en cuenta que no todo el contenido será visible hasta que se complete el proceso de indexación. Nuevamente, podemos revisar el registro de DSpace (`[dspace]/log/dspace.log.[Date]`) para obtener información sobre su estado.
