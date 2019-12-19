@@ -27,3 +27,21 @@ DSpace 6.3 presenta algunos cambios significativos a tener en cuenta antes de mi
 
 ### Cambio del archivo buil.properties por local.cfg
 El archivo de configuración **build.properties** ha sido reemplazado por un archivo de configuración denominado **local.cfg**. Este archivo permite anular fácilmente cualquier configuración, desde archivos _dspace.cfg_ o modules `/*.cfg`. Para ello, solo restaría copiar el contenido del módulo `/*.cfg` en el **local.cfg** y especificar un nuevo valor. También proporciona opciones de configuración mejoradas como se detalla en la documentación de referencia <https://wiki.duraspace.org/display/DSDOC6x/Configuration+Reference>
+
+El antiguo archivo **build.properties** ya no se usa ni se admite:
+* Como parte de la adición de este nuevo esquema de configuración, muchos de los ajustes de configuración en DSpace (principalmente aquellos en módulos `/*.cfg`) tuvieron que ser renombrados o antepuestos con el nombre del módulo. _**Esto significa que ya no se garantiza que las configuraciones 5.x (o inferiores) sean compatibles con 6.x**_. Si es posible, es recomendable comenzar con configuraciones nuevas y mover todas las configuraciones personalizadas localmente al nuevo archivo **local.cfg**.
+* Los Usuarios de Tareas de Curación deben tener en cuenta que, los cambios en el soporte de configuración de DSpace, han cambiado significativamente la forma en que funcionan las Propiedades de tareas. Consultar la siguiente documentación para obtener más detalles del Sistema de Curación <https://wiki.duraspace.org/display/DSDOC6x/Curation+System>
+
+### Cita en PDF
+Se cambió el nombre del archivo de configuración de la página de portada de citas PDF (de _diffminate-citation.cfg_ a _citation-page.cfg_). Consulte la siguiente documentación para obtener más detalles <https://wiki.duraspace.org/display/DSDOC5x/PDF+Citation+Cover+Page>
+
+### Eliminación de Legacy Search Engine y Legay Browse System
+El motor de búsqueda heredado (basado en Apache Lucene, API de código abierto para recuperación de información) y el sistema de navegación heredado (basado en tablas de base de datos) se han eliminado a partir de la versión de DSpace 6.0. Por otro lado, DSpace ahora solo usa Discovery (basado en Apache Solr) para todas las capacidades de Búsqueda y/o Navegación.
+
+### Eliminación de Lightweight Networking Interface (LNI)
+Lightweight Networking Interface o _Interfaz de Red Ligera de DSpace (LNI)_, que admite la API WebDAV / SOAP / RPC, se ha eliminado a partir de la versión de DSpace 6.0.
+DuraDSpace recomienda usar REST ó SWORD (v1 o v2) como reemplazo. Sin embargo, si aún se necesita, LNI (sin mantenimiento) todavía está disponible en <https://github.com/DSpace/dspace-lni>. Para información más detallada de LNI, ver <https://wiki.duraspace.org/display/DSPACE/LightweightNetworkInterface>
+
+### Eliminación del soporte con SRB
+La compatibilidad con el almacenamiento de archivos SRB (**Storage Resource Broker**) se ha eliminado a partir de la versión de DSpace 6.0. Cómo reemplazo, se agregó un nuevo sistema que presenta una opción de almacenamiento de archivos local tradicional (predeterminada) y una opción de almacenamiento de archivos de Amazon S3 (consultar la documentación de la capa de almacenamiento, especialmente [Configuración de Bitstream Store](https://wiki.duraspace.org/display/DSDOC6x/Storage+Layer#StorageLayer-ConfiguringtheBitstreamStore)). Para obtener más información sobre la eliminación de la compatibilidad con SRB, consultar también [DS-3055](https://jira.duraspace.org/browse/DS-3055).
+En resumen, la compatibilidad con SRB no contaba con mantenimiento (y aparentemente no se usaba) durante muchos años, y se eliminó junto con sus configuraciones.
