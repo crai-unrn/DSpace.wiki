@@ -21,3 +21,9 @@ La práctica hace la perfección y minimiza los problemas y  tiempo de inactivid
 | Apache Maven 3.0.4                    | Apache Maven 3.0.5 o superior | Actualizar |
 | Apache Ant 1.8.2                      | Apache Ant 1.8 o superior     |            |
 | Apache Tomcat 7                       | Apache Tomcat 7 o superior    |            |
+
+## Cambios significativos de DSpace 6.3
+DSpace 6.3 presenta algunos cambios significativos a tener en cuenta antes de migrar:
+
+### Cambio del archivo buil.properties por local.cfg
+El archivo de configuración **build.properties** ha sido reemplazado por un archivo de configuración denominado **local.cfg**. Este archivo permite anular fácilmente cualquier configuración, desde archivos _dspace.cfg_ o modules `/*.cfg`. Para ello, solo restaría copiar el contenido del módulo `/*.cfg` en el **local.cfg** y especificar un nuevo valor. También proporciona opciones de configuración mejoradas como se detalla en la documentación de referencia <https://wiki.duraspace.org/display/DSDOC6x/Configuration+Reference>
