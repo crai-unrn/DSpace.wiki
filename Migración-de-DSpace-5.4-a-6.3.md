@@ -45,3 +45,36 @@ DuraDSpace recomienda usar REST ó SWORD (v1 o v2) como reemplazo. Sin embargo, 
 ### Eliminación del soporte con SRB
 La compatibilidad con el almacenamiento de archivos SRB (**Storage Resource Broker**) se ha eliminado a partir de la versión de DSpace 6.0. Cómo reemplazo, se agregó un nuevo sistema que presenta una opción de almacenamiento de archivos local tradicional (predeterminada) y una opción de almacenamiento de archivos de Amazon S3 (consultar la documentación de la capa de almacenamiento, especialmente [Configuración de Bitstream Store](https://wiki.duraspace.org/display/DSDOC6x/Storage+Layer#StorageLayer-ConfiguringtheBitstreamStore)). Para obtener más información sobre la eliminación de la compatibilidad con SRB, consultar también [DS-3055](https://jira.duraspace.org/browse/DS-3055).
 En resumen, la compatibilidad con SRB no contaba con mantenimiento (y aparentemente no se usaba) durante muchos años, y se eliminó junto con sus configuraciones.
+
+### Grupos de usuarios
+Los grupos de usuarios **Administrador** y **Anónimo** no se pueden renombrar ni eliminar. Si alguno fuese modificado, se volverá a cambiar de nombre durante la actualización. DSpace depende de estos nombres específicos debido a cambios internos del sistema.
+
+### Generación de miniaturas
+Se ha eliminado la generación de miniaturas PDF de XPDF. Utilizar generadores cómo [ImageMagick](https://wiki.duraspace.org/display/DSDOC6x/ImageMagick+Media+Filters) o PDFBox.
+
+### Creación de handles
+La estrategia predeterminada para crear nuevos identificadores para elementos versionados ha cambiado. Ver más información en [Identifier Service Override](https://wiki.duraspace.org/display/DSDOC6x/Item+Level+Versioning#ItemLevelVersioning-IdentifierServiceOverride)
+
+### Estadísticas de uso de Elasticsearch
+La función de estadísticas de uso de Elasticsearch está en desuso en la versión 6.0. Si bien todavía funciona, y puede continuar usándose, en una futura versión de DSpace se eliminará. Se recomienda utilizar el motor de estadísticas de SOLR predeterminado y/o la integración de DSpace con Google Analytics. Consulte [DS-2897](https://jira.duraspace.org/browse/DS-2897) para más información.
+
+## Pasos para migrar a DSpace 6.3
+A continuación se detallan una estimación de pasos que deberían seguirse a la hora de migrar DSpace a la versión 6.3. A medida que se avance con este proceso, se irá documentando el mismo con el objetivo de ayudar a la comunidad Universitaria. La documentación generada deberá publicarse libremente en la wiki del repositorio del RID-UNRN: <https://github.com/crai-unrn/DSpace/wiki>
+
+### 1. Realizar un Backup de nuestro DSpace
+Antes de comenzar la actualización, se recomienda crear una copia de seguridad de la instancia de DSpace. Las copias de seguridad son fáciles de recuperar, pero una instalación y/o actualización fallida es muy difícil. Las cosas específicas de DSpace para respaldar son: 
+* Configuraciones
+* Modificaciones del código fuente
+* Base de datos y almacén de activos.
+* En el servidor que ejecuta DSpace, verificar tareas cron programadas, el contenedor de servlets y la base de datos.
+
+Realizar una copia de seguridad completa del sistema que incluya:
+* Base de datos: realizar un snapshot a través del comando `pg_dump` de Postgres.
+* Assetstore: Realizar una copia de seguridad del directorio `[dspace]/assetstore`, así como su configuración `[dspace]/config/dspace.cfg` ("_assetstore.dir_" y "_assetstore.dir.#_")
+* Personalizaciones: si se posee un código personalizado, como temas, modificaciones y/o scripts, realizar una copia de los mismos.
+* Datos estadísticos: Realizar una copia de seguridad de los directorios:
+  * `[dspace]/elasticsearch`
+  * `[dspace]/solr/statistics`
+
+### 2. Actualizar los requisitos del servidor
+Como se mencionó anteriormente, DSpace 6.3 cuenta con requisitos mínimos de sistema. Ver sección [Requisitos mínimos para migrar a DSpace 6.3](#requisitos-mínimos-para-migrar-a-dspace-6.3).
