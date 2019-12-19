@@ -145,7 +145,8 @@ En versiones recientes de DSpace, algunos de los nombres de los scripts han camb
 
 Fuente: https://wiki.duraspace.org/display/DSDOC6x/Upgrading+DSpace
 
-### Solución y Errores encontrados
+## Solución y Errores encontrados
+### Pasos del RID para migrar DSpace
 #### 1. Crear la rama en la que vamos a trabajar denominada según la versión elegida
    ```sh
    git checkout -b merge-con-ds63
@@ -168,5 +169,121 @@ Verificar
 ```sh
 git remote -v
 ```
-
 Fuente: https://github.com/Esri/developer-support/wiki/Setting-the-upstream-for-a-fork
+
+#### 3. Realizar el merge con el tag _dspace-6.3_
+Mergear la rama _merge-con-ds6.3_ con el tag _upstream/dspace-6.3_
+```sh
+git checkout merge-con-ds6.3
+git merge --commit upstream/dspace-6.3
+```
+
+#### 4. Resolver conflictos entre las ramas
+Si las personalizaciones del repositorio están hechas de acuerdo a las recomendaciones de dspace, es decir, todas ellas se encuentran en la carpeta `dspace/modules` y `dspace/conf`, se podría hacer un upgrade de 5 a 6 simplemente con un merge con `upstream/dspace-6.3`. 
+Sin embargo, si existen cambios de JSPUI o XMLUI fuera de modules, sería conveniente revisarlos (por ejemplo hacer un diff con un 5x limpio) y pasar a `dspace/modules` lo máximo posible. Luego, intentar hacer el merge, sabiendo que habrá menos conflictos.
+
+#### 5. Compilar DSpace 6.3
+```sh
+mvn -U clean package
+```
+
+### Errores en la compilación
+Al momento de compilar el código, salió el siguiente error:
+```bash
+[INFO] 100 warnings 
+[INFO] -------------------------------------------------------------
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/msanhueza/Repositorios/rid/DSpace/dspace-api/src/main/java/org/dspace/storage/rdbms/migration/V5_0_2014_09_25__DS_1582_Metadata_For_All_Objects_drop_constraint.java:[55,34] method dropDBConstraint in class org.dspace.storage.rdbms.migration.MigrationUtils cannot be applied to given types;
+  required: java.sql.Connection,java.lang.String,java.lang.String,java.lang.String
+  found: java.sql.Connection,java.lang.String,java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /home/msanhueza/Repositorios/rid/DSpace/dspace-api/src/main/java/org/dspace/storage/rdbms/migration/V1_3_9__Drop_constraint_for_DSpace_1_4_schema.java:[54,34] method dropDBConstraint in class org.dspace.storage.rdbms.migration.MigrationUtils cannot be applied to given types;
+  required: java.sql.Connection,java.lang.String,java.lang.String,java.lang.String
+  found: java.sql.Connection,java.lang.String,java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] -> [Help 1]
+org.apache.maven.lifecycle.LifecycleExecutionException: Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.5.1:compile (default-compile) on project dspace-api: Compilation failure
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:215)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:156)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:148)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:117)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:81)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:56)
+    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:128)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:305)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:192)
+    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:105)
+    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:956)
+    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:288)
+    at org.apache.maven.cli.MavenCli.main (MavenCli.java:192)
+    at sun.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+    at sun.reflect.NativeMethodAccessorImpl.invoke (NativeMethodAccessorImpl.java:62)
+    at sun.reflect.DelegatingMethodAccessorImpl.invoke (DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke (Method.java:498)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:289)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:229)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:415)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:356)
+Caused by: org.apache.maven.plugin.compiler.CompilationFailureException: Compilation failure
+    at org.apache.maven.plugin.compiler.AbstractCompilerMojo.execute (AbstractCompilerMojo.java:972)
+    at org.apache.maven.plugin.compiler.CompilerMojo.execute (CompilerMojo.java:129)
+    at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo (DefaultBuildPluginManager.java:137)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:210)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:156)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:148)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:117)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:81)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:56)
+    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:128)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:305)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:192)
+    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:105)
+    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:956)
+    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:288)
+    at org.apache.maven.cli.MavenCli.main (MavenCli.java:192)
+    at sun.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+    at sun.reflect.NativeMethodAccessorImpl.invoke (NativeMethodAccessorImpl.java:62)
+    at sun.reflect.DelegatingMethodAccessorImpl.invoke (DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke (Method.java:498)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:289)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:229)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:415)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:356)
+[ERROR] 
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <goals> -rf :dspace-api
+```
+#### Posibles soluciones
+1. Eliminar la carpeta ~/.md/repository (no sirvió)
+2. export MAVEN_OPTS="-Xmx4G" (no sirvió)
+3. Setear JAVA_HOME y agregarlo al PATH (no sirvió)
+   1. export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64
+   2. export PATH=$PATH:$JAVA_HOME/bin
+
+#### Solución definitiva
+En las clases que se habían modificado fuera de `dspace/modules` se creó un merge entre lo que tenía y lo propio de la versión de DSpace. De esta forma, había código de más que no era correcto o código repetido.
+
+Compilar la vista con Apache Ant
+```sh
+ant update
+```
+
+Puede ser que falle porque falta instalar la extensión de pgcrypto. Para ello, habilitamos la extensión en la base de datos de DSpace.
+```bash
+# Login to your "dspace" database as a superuser
+sudo su postgres
+psql dspace
+```
+Una vez dentro de la Base de Datos ejecutar el comando:
+```bash
+# Enable the pgcrypto extension on this database
+CREATE EXTENSION pgcrypto;
+```
+
