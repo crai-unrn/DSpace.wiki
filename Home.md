@@ -1,12 +1,29 @@
-## CRAI - Centro de Recursos para el Aprendizaje y la Investigación
+**RID-UNRN**, el Repositorio Institucional Digital de la Universidad Nacional de Río Negro, tiene como objetivos, reunir, archivar y preservar la producción intelectual resultante de la actividad académica e investigadora de nuestra comunidad universitaria, en formato digital, y ofrecer acceso abierto a dicha producción. La colección abarca tesis de grado y posgrado, artículos de revistas, libros y capítulos, documentos de trabajo, preprints, actas de congresos, etc.
 
-En 2018 se creó el Centro de Recursos para el Aprendizaje y la Investigación, CRAI-UNRN, una interfaz única de acceso que integra y articula los principales recursos de información generados y gestionados por la Universidad. Es un espacio virtual cuyo objetivo es concentrar, difundir y poner en acceso la totalidad de servicios bibliográficos, respondiendo a los ejes principales de docencia e investigación.
+RID-UNRN está basado en los fundamentos filosóficos del acceso abierto y promueve los valores de:
+  * Acceso a la información
+  * Soberanía tecnológica e informacional
+  * Igualdad
+  * Excelencia académica
+  * Pluralidad
 
-URL: https://crai.unrn.edu.ar/
+El RID-UNRN adhiere a la Iniciativa de Acceso Abierto, que sustenta el principio de la libre disposición de la información.
+<p align="center">
+<img src="https://rid.unrn.edu.ar/jspui/image/logo-acceso-abierto.jpeg" alt="Acceso Abierto">
+</p>
 
-Entre los recursos accesibles desde el CRAI se destacan:
-1. [Repositorio Institucional Digital (RID-UNRN)](https://rid.unrn.edu.ar/)
-2. [Catálogos de Bibliotecas de Sede](https://koha.unrn.edu.ar/)
-3. [Biblioteca Electrónica de Ciencia y Tecnología (MinCyT)](http://www.biblioteca.mincyt.gob.ar/)
-4. [Sistema Nacional de Repositorios Digitales (SNRD)](http://repositoriosdigitales.mincyt.gob.ar/vufind/)
-5. Entre otros
+> El RID-UNRN pertene al Centro de Recursos para el Aprendizaje y la Investigación (CRAI). El CRAI, creado en el año 2018, es una interfaz única de acceso que integra y articula los principales recursos de información generados y gestionados por la Universidad. Es un espacio virtual cuyo objetivo es concentrar, difundir y poner en acceso la totalidad de servicios bibliográficos, respondiendo a los ejes principales de docencia e investigación. URL: https://crai.unrn.edu.ar/
+
+#### Organización del RID-UNRN
+Su contenido está organizado en comunidades y colecciones, según la tipología, origen y objeto de los documentos:
+  * Congresos y jornadas
+  * Datos primarios
+  * Investigación
+  * Libros
+  * Multimedia
+  * Digesto universitario
+  * Recursos Digitales Accesibles
+  * Recursos y Materiales Educativos
+  * Revistas Científicas
+  * Sinfónica
+  * Tesis y Trabajos Finales
