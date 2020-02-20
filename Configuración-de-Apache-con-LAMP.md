@@ -1,5 +1,3 @@
-### Configuración de Apache
-
 Actualmente, Apache está instalado bajo la versión de LAMP, acrónimo usado para describir un sistema de infraestructura de internet que usa las siguientes herramientas:
 Linux, el sistema operativo; En algunos casos también se refiere a LDAP.
 Apache, el servidor web;
