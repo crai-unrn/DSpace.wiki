@@ -16,8 +16,8 @@
  * [Configurar Altmetrics en DSpace con JSPUI](https://github.com/crai-unrn/DSpace/wiki/Configurar-Altmetrics-en-DSpace-con-JSPUI)
 
 **Migración de DSpace 5.4 a 6.3**
- * Requerimientos previos (TODO)
- * Pasos a seguir (TODO)
+ * [Requerimientos previos](https://github.com/crai-unrn/DSpace/wiki/Requisitos-m%C3%ADnimos-e-informaci%C3%B3n-antes-de-migrar)
+ * [Pasos para migrar a DSpace 6.3](https://github.com/crai-unrn/DSpace/wiki/Pasos-para-migrar-a-DSpace-6.3)
 
 **Tutoriales de DSpace**
  * [Actualizar y compilar código DSpace en el servidor](https://github.com/crai-unrn/DSpace/wiki/Actualizar-y-compilar-c%C3%B3digo-DSpace-en-el-servidor)
