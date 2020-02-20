@@ -1,5 +1,3 @@
-# Install Dspace en Windows
-
 Fuente: https://wiki.duraspace.org/display/DSPACE/Installing+DSpace+on+Windows
 
 #### Entorno de trabajo
