@@ -72,11 +72,17 @@ Actualizar todas las referencias al usuario:grupo **tomcat8:tomcat8** en las cro
   missingok
   create 640 user_dspace adm
 }
-``` 
+```
 
 **5**- Reiniciamos Tomcat.
 ```bash
 sudo service tomcat8 start
+```
+
+Puede pasar que al momento de iniciar el servicio de Tomcat este falle. Esto se debe a que el usuario dspace no tiene acceso a la carpeta de instalación de tomcat `/var/lib/tomcat8` (debido a que se instaló con un usuario root). Para cambiar el usuario debemos hacer lo siguiente:
+
+```bash
+sudo chown user_dspace /var/lib/tomcat8/
 ```
 
 ### Configuración JVM
