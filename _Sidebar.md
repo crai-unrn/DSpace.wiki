@@ -10,6 +10,7 @@
     2. [Windows 10](https://github.com/crai-unrn/DSpace/wiki/Install-Dspace-en-Windows)
 
 **Configuraciones de DSpace**
+ * Instalación en ambiente de producción (TODO)
  * Configurar Apache Server (TODO)
  * [Configurar Google Analytics en DSpace](https://github.com/crai-unrn/DSpace/wiki/Configurar-Google-Analytics-en-DSpace)
  * [Configurar Altmetrics en DSpace con JSPUI](https://github.com/crai-unrn/DSpace/wiki/Configurar-Altmetrics-en-DSpace-con-JSPUI)
