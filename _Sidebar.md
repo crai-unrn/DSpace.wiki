@@ -7,8 +7,8 @@
  * [Organización de DSpace](https://github.com/crai-unrn/DSpace/wiki/Organizaci%C3%B3n-DSpace)
 
 **Configuraciones de DSpace**
- * Instalación en ambiente de producción (TODO)
- * Instalación de ambientes de pruebas
+ * Instalación en producción (TODO)
+ * Instalación de desarrollo
     1. [Ubuntu 18.04](https://github.com/crai-unrn/DSpace/wiki/Instalar-DSpace-en-Ubuntu-Desktop-18.04)
     2. [Windows 10](https://github.com/crai-unrn/DSpace/wiki/Instalar-Dspace-en-Windows)
  * Configurar Apache Server (TODO)
