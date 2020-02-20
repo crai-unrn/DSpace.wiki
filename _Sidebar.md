@@ -10,7 +10,7 @@
  * Instalación en ambiente de producción (TODO)
  * Instalación de ambientes de pruebas
     1. [Ubuntu 18.04](https://github.com/crai-unrn/DSpace/wiki/Instalar-DSpace-en-Ubuntu-Desktop-18.04)
-    2. [Windows 10](https://github.com/crai-unrn/DSpace/wiki/Install-Dspace-en-Windows)
+    2. [Windows 10](https://github.com/crai-unrn/DSpace/wiki/Instalar-Dspace-en-Windows)
  * Configurar Apache Server (TODO)
  * [Configurar Google Analytics en DSpace](https://github.com/crai-unrn/DSpace/wiki/Configurar-Google-Analytics-en-DSpace)
  * [Configurar Altmetrics en DSpace con JSPUI](https://github.com/crai-unrn/DSpace/wiki/Configurar-Altmetrics-en-DSpace-con-JSPUI)
