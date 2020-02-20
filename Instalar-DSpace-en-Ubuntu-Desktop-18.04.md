@@ -1,4 +1,3 @@
-# Instalar DSpace en Ubuntu Desktop 18.04
 #### En una terminal de ubuntu ejecutar:
 ```sh
 apt-get update
