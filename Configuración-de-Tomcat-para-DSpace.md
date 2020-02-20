@@ -104,3 +104,6 @@ JAVA_OPTS="-Djava.awt.headless=true -Xmx2g --XX:+UseConcMarkSweepGC"
 El indicador `Xms` no tiene un valor predeterminado y `Xms`, generalmente, tiene un valor predeterminado de 256 MB. Un uso común de estos indicadores es cuando nos encontramos con el clásico error `java.lang.OutOfMemoryError`.
 
 > **NOTA**: Tener en cuenta que la JVM usa más memoria de la que se menciona en la variable `JAVA_OPTS`, debido a los métodos de Java, las pilas de subprocesos, los indicadores nativos que se asignan en memoria separada y las estructuras de datos internos de la JVM.
+
+
+**FUENTE**: https://github.com/sedici/DSpace/wiki/Configuraci%C3%B3n-por-defecto-en-Tomcat
