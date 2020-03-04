@@ -23,7 +23,9 @@ En un servidor de producción para aplicaciones DSpace, generalmente se utiliza 
 ### Activar AJP Connector de Tomcat
 El **Apache JServ Protocol (AJP)** es una versión binaria optimizada del protocolo HTTP que, en su mayoría, se usa para permitir que Tomcat se comunique con un servidor web Apache, permitiendo entregar contenido estático y solicitudes de proxy para equilibrar las cargas de solicitudes de manera efectiva en toda la red.
 
-![apache-tomcat](https://user-images.githubusercontent.com/48287524/75894150-90cd0900-5e12-11ea-9abf-ac927a04f758.png)
+<p align="center">
+  <img height="400" src="https://user-images.githubusercontent.com/48287524/75894150-90cd0900-5e12-11ea-9abf-ac927a04f758.png" alt="Apache y tomcat">
+</p>
 
 En el archivo `/etc/tomcat8/server.xml` de Tomcat, asegurarse de que el conector AJP no esté COMENTADO. Por lo general, esto se ejecuta en el puerto 8009, pero se puede cambiar.
 
