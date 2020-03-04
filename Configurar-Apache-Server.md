@@ -3,11 +3,15 @@ En términos generales, un servidor proxy es una interfaz de comunicación en un
 
 Un **servidor de reenvío** canaliza todas las solicitudes procedentes de la red interna y las transmite al servidor de destino en Internet con su propia dirección remitente. Las respuestas del servidor suelen llegar al proxy antes de que se repartan por los diferentes dispositivos cliente, que permanecen en el anonimato -a no ser que se trate de un proxy transparente. Para ahorrar ancho de banda y hacer que aumente la velocidad con la que se puede acceder a las páginas web, los servidores proxy se suelen programar de manera que sean capaces de almacenar el contenido más solicitado en el caché para que esté disponible directamente sin necesidad de tener que volver a preguntar al servidor.
 
-![Forward_Proxy](https://user-images.githubusercontent.com/48287524/75888227-cf11fa80-5e09-11ea-8a0f-c614641c5f9b.png)
+<p align="center">
+  <img height="400" src="https://user-images.githubusercontent.com/48287524/75888227-cf11fa80-5e09-11ea-8a0f-c614641c5f9b.png" alt="Forward Proxy">
+</p>
 
 Mientras que un proxy de reenvío protege los dispositivos cliente en una red de las influencias procedentes de Internet, un **proxy inverso**, por el contrario, trabaja de modo que los proteja en sentido opuesto. Uno o varios servidores web activan un servidor proxy de tales características como componente de seguridad adicional para que pueda hacerse cargo de las solicitudes procedentes de Internet y las transmita a un servidor backend en segundo plano.
 
-![Reverse_Proxy](https://user-images.githubusercontent.com/48287524/75888201-c91c1980-5e09-11ea-8cd6-1c59df72a4e2.png)
+<p align="center">
+  <img height="400" src="https://user-images.githubusercontent.com/48287524/75888201-c91c1980-5e09-11ea-8cd6-1c59df72a4e2.png" alt="Reverse Proxy">
+</p>
 
 Como interfaz de comunicación antepuesta a la red, **un proxy inverso** puede asumir diversas funciones para lograr la seguridad del servidor backend y para optimizar el tráfico de datos.
 
@@ -70,5 +74,9 @@ En el archivo creado, poner lo siguiente:
 ### Habilitar vhost de DSpace
 ```sh
 a2ensite dspace.conf
+```
+
+### Reiniciar servidor Apache
+```sh
 service apache2 restart
 ```
