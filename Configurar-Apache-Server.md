@@ -58,6 +58,9 @@ En el archivo creado, poner lo siguiente:
   # Opcional
   ServerAlias dspace.localhost
 
+  # Deshabilita el Forward Proxy
+  ProxyRequests Off
+
   # Redirige todas las solicitudes al puerto 8009 (Conector AJP de Tomcat)
   # Proxy hacia dspace
   ProxyPass / ajp://localhost:8009/
