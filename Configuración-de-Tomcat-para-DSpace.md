@@ -1,5 +1,7 @@
-## Distribuciones derivados de Debian
+## Tomcat
+Tomcat es el web container que normalmente se utiliza para hacer un deploy de las [aplicaciones que DSpace ofrece](https://github.com/crai-unrn/DSpace/wiki/Arquitectura-de-DSpace#aplicaciones). Al momento de instalarlo hay que tener una serie de consideraciones para evitar problemas posteriormente. Leer en la [documentación oficial](https://wiki.lyrasis.org/display/DSDOC6x/Installing+DSpace#InstallingDSpace-ServletEngine(ApacheTomcat7orlater,Jetty,CauchoResinorequivalent)) para averiguar las configuraciones recomendadas para Tomcat.
 
+## Distribuciones derivados de Debian
 Una distribución derivada de Debian es una distribución que está basada en el trabajo hecho en Debian pero que tiene sus propias metas, identidad y audiencia, y que ha sido creada por una entidad independiente de Debian. Ej: Ubuntu, Kali Linux, entre otros.
 
 En la mayoría de los entornos de producción (y en algunos de desarrollo) instalaremos `tomcat` a partir de un paquete mediante el instalador del sistema (`apt-get`). Antes de poder comenzar a utilizar la instalación de DSpace, será necesario configurar algunos parámetros por defecto en Tomcat.
