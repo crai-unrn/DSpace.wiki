@@ -7,7 +7,7 @@
 **Configuraciones de DSpace**
  * Instalar DSpace en producción (TODO)
  * [Instalar DSpace en desarrollo](https://github.com/crai-unrn/DSpace/wiki/Instalaci%C3%B3n-de-DSpace-en-desarrollo)
- * Configurar Apache Server (TODO)
+ * [Configurar Apache Server](https://github.com/crai-unrn/DSpace/wiki/Configurar-Apache-Server)
  * [Configurar Tomcat para DSpace](https://github.com/crai-unrn/DSpace/wiki/Configuraci%C3%B3n-de-Tomcat-para-DSpace)
 
 **Migración de DSpace 5.4 a 6.3**
