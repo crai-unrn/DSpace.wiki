@@ -1,6 +1,7 @@
 > **[!] IMPORTANTE [!]**: página en construcción
 
 ## Configuración de Tomcat
+### Instalación y configuración por defecto de Tomcat
 Para instalar y configurar Apache Tocamt leer la documentación [Configuración de Tomcat para DSpace](https://github.com/crai-unrn/DSpace/wiki/Configuraci%C3%B3n-de-Tomcat-para-DSpace)
 
 ### Deploy de las aplicaciones web de DSpace
