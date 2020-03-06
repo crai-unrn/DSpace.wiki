@@ -1,6 +1,7 @@
 > **[!] IMPORTANTE [!]**: página en construcción
 
-## Índice
+## Índice}
+- [Configuración de la Base de Datos](#configuración-de-la-base-de-datos)
 - [Configuración de Tomcat](#configuración-de-tomcat)
     - [Instalación y configuración por defecto de Tomcat](#instalación-y-configuración-por-defecto-de-tomcat)
     - [Deploy de las aplicaciones web de DSpace](#deploy-de-las-aplicaciones-web-de-dspace)
@@ -11,6 +12,28 @@
     - [Configurar Apache](#configurar-apache)
     - [Configurar SOLR para que sea accesible desde Apache](#configurar-solr-para-que-sea-accesible-desde-apache)
     - [Activar módulo DEFLATE](#activar-módulo-deflate)
+
+## Configuración de la Base de Datos
+### Lado del servidor
+Para configurar el servidor de la base de datos que utilizará DSpace ver [Configuración de la Base de Datos de DSpace](https://github.com/crai-unrn/DSpace/wiki/Configuraci%C3%B3n-de-la-Base-de-Datos-de-DSpace)
+
+### Lado del código de DSpace
+Por defecto, DSpace utiliza PostgreSQL como base de datos. Sin embargo, hay que 
+En el archivo `dspace.cfg`, verificar que la configuración del db.driver sea igual a la siguiente:
+
+```bash
+# JDBC Driver
+#    * For Postgres: org.postgresql.Driver
+#    * For Oracle:   oracle.jdbc.OracleDriver
+db.driver = org.postgresql.Driver
+
+# Database Dialect (for Hibernate)
+#    * For Postgres: org.dspace.storage.rdbms.hibernate.postgres.DSpacePostgreSQL82Dialect
+#    * For Oracle:   org.hibernate.dialect.Oracle10gDialect
+db.dialect = org.dspace.storage.rdbms.hibernate.postgres.DSpacePostgreSQL82Dialect
+```
+
+Esta configuración es utilizada por [Hibernate](http://hibernate.org/) para saber qué dialecto utilizará para comunicarse con la base de la datos.
 
 ## Configuración de Tomcat
 ### Instalación y configuración por defecto de Tomcat
