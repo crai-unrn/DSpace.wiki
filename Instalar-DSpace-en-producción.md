@@ -1,7 +1,7 @@
 > **[!] IMPORTANTE [!]**: página en construcción
 
 ## Índice
-- [Configuración de Tomcat](#configuracion-de-tomcat)
+- [Configuración de Tomcat](#configuración-de-tomcat)
 
 ## Configuración de Tomcat
 ### Instalación y configuración por defecto de Tomcat
