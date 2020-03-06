@@ -86,3 +86,24 @@ Agregar al archivo [vhost de Apache](https://github.com/crai-unrn/DSpace/wiki/Co
   </Location>
 </VirtualHost>
 ```
+
+### Activar módulo DEFLATE
+El módulo `mod_deflate` del servidor web Apache permite la compresión de archivos HTML y CSS mediante gzip.
+De esta forma se puede llegar a reducir el volumen de los datos que vayan a ser transferidos hasta un 70 %. Esto se refleja en tiempos de carga más breves para el sitio web. Dicha compresión puede mejorar notablemente el rendimiento, sobre todo en el caso de aquellos usuarios con conexiones más lentas (por ejemplo a través de un Smartphone).
+
+```xml
+<VirtualHost *:80>
+
+  { ...configuraciones previas...}
+  
+  #Se comprime todos los contenidos textuales
+  <IfModule mod_deflate.c>
+    AddType text/javascript .js
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css
+    AddOutputFilterByType DEFLATE text/javascript application/x-javascript application/javascript application/ecmascript
+    AddOutputFilterByType DEFLATE application/xml application/xhtml+xml application/json
+    AddOutputFilterByType DEFLATE application/rss+xml application/atom+xml  
+    AddOutputFilterByType DEFLATE application/vnd.ms-fontobject application/x-font-ttf font/opentype image/svg+xml
+  </IfModule>
+</VirtualHost>
+```
