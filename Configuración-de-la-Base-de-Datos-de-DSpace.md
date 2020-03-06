@@ -2,6 +2,16 @@
 DSpace utiliza como base de datos por defecto a PostgreSQL. [PostgreSQL](https://www.postgresql.org/), también llamado _postgres_, es un gestor de bases de datos relacional y orientado a objetos. Su licencia y desarrollo es de código abierto, siendo mantenida por una comunidad de desarrolladores, colaboradores y organizaciones comerciales denominada PDGD (PostgreSQL Global Development Group, por sus siglas en inglés).
 PostgreSQL es reconocido actualmente como uno de los sistemas gestores de bases de datos relacionales más potentes del mercado. Presenta fácil accesibilidad, es multiplataforma y está disponible para su utilización en casi todos los sistemas operativos utilizados en la actualidad sin disminuír su rendimiento.
 
+Índice
+- [Instalar PostgreSQL](#instalar-postgresql)
+- [Crear el usuario dspace](#crear-el-usuario-dspace)
+- [Crear la base de datos dspace](#crear-la-base-de-datos-dspace)
+- [Probar la conexión a la BD](#probar-la-conexión a-la-bd)
+- [Permitir que el usuario dspace se conecte a la bd](#permitir-que-el-usuario-dspace-se-conecte-a-la-bd)
+    - [Archivo pg_hba.conf](#archivo-pg_hba.conf)
+    - [Archivo postgresql.conf](#archivo-postgresql.conf)
+- [Reiniciar el servidor de postgresql](#reiniciar-el-servidor-de-postgresql)
+
 ## Instalar PostgreSQL
 
 ```sh
@@ -88,7 +98,7 @@ Con la sesión del usuario postgres activa, ejecutar
 psql --host=localhost --username=dspace --password
 ```
 
-## Permitir que el usuario dspace se conecte a la base de datos
+## Permitir que el usuario dspace se conecte a la bd
 ### Archivo pg_hba.conf
 El archivo pg_hba.conf. Este fichero se utiliza para definir los diferentes tipos de accesos que un usuario tiene en el cluster PostgreSQL. Todas las lineas que empiezen con el caracter # se interpretan como comentarios. El resto debe de tener el siguiente formato:
 
