@@ -2,6 +2,15 @@
 
 ## Índice
 - [Configuración de Tomcat](#configuración-de-tomcat)
+    - [Instalación y configuración por defecto de Tomcat](#instalación-y-configuración-por-defecto-de-tomcat)
+    - [Deploy de las aplicaciones web de DSpace](#deploy-de-las-aplicaciones-web-de-dspace)
+        - [Técnica A](#técnica-a)
+        - [Técnica B](#técnica-b)
+- [Configuración de Apache Server (proxy reverso)](#configuración-de-apache-server)
+    - [Instalar Apache](#instalar-apache)
+    - [Configurar Apache](#configurar-apache)
+    - [Configurar SOLR para que sea accesible desde Apache](#configurar-solr-para-que-sea-accesible-desde-apache)
+    - [Activar módulo DEFLATE](#activar-módulo-deflate)
 
 ## Configuración de Tomcat
 ### Instalación y configuración por defecto de Tomcat
