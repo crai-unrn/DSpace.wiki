@@ -6,10 +6,10 @@ PostgreSQL es reconocido actualmente como uno de los sistemas gestores de bases 
 - [Instalar PostgreSQL](#instalar-postgresql)
 - [Crear el usuario dspace](#crear-el-usuario-dspace)
 - [Crear la base de datos dspace](#crear-la-base-de-datos-dspace)
-- [Probar la conexión a la BD](#probar-la-conexión a-la-bd)
+- [Probar la conexión a la BD](#probar-la-conexión-a-la-bd)
 - [Permitir que el usuario dspace se conecte a la bd](#permitir-que-el-usuario-dspace-se-conecte-a-la-bd)
-    - [Archivo pg_hba.conf](#archivo-pg_hba.conf)
-    - [Archivo postgresql.conf](#archivo-postgresql.conf)
+    - [Archivo pg_hba.conf](#archivo-pg-hba-conf)
+    - [Archivo postgresql.conf](#archivo-postgresql-conf)
 - [Reiniciar el servidor de postgresql](#reiniciar-el-servidor-de-postgresql)
 
 ## Instalar PostgreSQL
