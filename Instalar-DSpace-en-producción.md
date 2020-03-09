@@ -18,7 +18,7 @@
 Para configurar el servidor de la base de datos que utilizará DSpace ver [Configuración de la Base de Datos de DSpace](https://github.com/crai-unrn/DSpace/wiki/Configuraci%C3%B3n-de-la-Base-de-Datos-de-DSpace)
 
 ### Lado del código de DSpace
-Por defecto, DSpace utiliza PostgreSQL como base de datos. Sin embargo, hay que verificar que en archivo `dspace.cfg` la configuración del db.driver y db.dialect sea igual a la siguiente:
+Por defecto, DSpace utiliza PostgreSQL como base de datos. Sin embargo, hay que verificar que en el archivo `dspace.cfg` la configuración del db.driver y db.dialect sea igual a la siguiente:
 
 ```bash
 # JDBC Driver
