@@ -1,6 +1,6 @@
 > **[!] IMPORTANTE [!]**: página en construcción
 
-## Índice}
+## Índice
 - [Configuración de la Base de Datos](#configuración-de-la-base-de-datos)
 - [Configuración de Tomcat](#configuración-de-tomcat)
     - [Instalación y configuración por defecto de Tomcat](#instalación-y-configuración-por-defecto-de-tomcat)
