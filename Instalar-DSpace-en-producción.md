@@ -27,6 +27,8 @@ apt-get install openjdk-11-jdk
 apt-get install maven ant git
 ```
 
+> **(!) Atención (!)**: Asegúrese de instalar el JDK y no solo el JRE. En este momento, DSpace requiere que se instale el JDK completo (Java Development Kit), en lugar de solo el JRE (Java Runtime Environment). Ver más en <https://wiki.lyrasis.org/display/DSDOC6x/Installing+DSpace#InstallingDSpace-JavaJDK7or8(OpenJDKorOracleJDK)>
+
 ### Crear usuario DSpace
 ```bash
 mkdir /var/dspace
