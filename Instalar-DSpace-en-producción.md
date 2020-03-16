@@ -15,13 +15,12 @@
     - [Activar módulo DEFLATE](#activar-módulo-deflate)
 
 ## Configuración del usuario y home de DSpace
-### Instalar dependencias necesarias
+### Instalar dependencias de desarrollo
 
 ```bash
 apt-get update && apt-get upgrade
-apt-get install jessie-backports openjdk-8-jre-headless ca-certificates-java
-apt-get install maven ant-contrib git
-apt-get install build-essential apt-utils
+apt-get install openjdk-11-jre-headless
+apt-get install maven ant git
 ```
 
 ### Crear usuario DSpace
