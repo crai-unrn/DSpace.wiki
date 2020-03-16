@@ -23,7 +23,7 @@
 
 ```bash
 apt-get update && apt-get upgrade
-apt-get install openjdk-11-jre-headless
+apt-get install openjdk-11-jdk
 apt-get install maven ant git
 ```
 
