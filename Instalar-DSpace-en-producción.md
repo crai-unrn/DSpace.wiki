@@ -1,6 +1,7 @@
 > **[!] IMPORTANTE [!]**: página en construcción
 
 ## Índice
+- [Configuración del usuario y home de DSpace](#Configuración-del-usuario-y-home-de-dspace)
 - [Configuración de la Base de Datos](#configuración-de-la-base-de-datos)
 - [Configuración de Tomcat](#configuración-de-tomcat)
     - [Instalación y configuración por defecto de Tomcat](#instalación-y-configuración-por-defecto-de-tomcat)
@@ -12,6 +13,23 @@
     - [Configurar Apache](#configurar-apache)
     - [Configurar SOLR para que sea accesible desde Apache](#configurar-solr-para-que-sea-accesible-desde-apache)
     - [Activar módulo DEFLATE](#activar-módulo-deflate)
+
+## Configuración del usuario y home de DSpace
+### Instalar dependencias necesarias
+
+```bash
+apt-get update && apt-get upgrade
+apt-get install jessie-backports openjdk-8-jre-headless ca-certificates-java
+apt-get install maven ant-contrib git
+apt-get install build-essential apt-utils
+```
+
+### Crear usuario DSpace
+```bash
+mkdir /var/dspace
+useradd --home-dir /var/dspace --shell /bin/bash dspace
+chown dspace.dspace /var/dspace -R
+```
 
 ## Configuración de la Base de Datos
 ### Lado del servidor
