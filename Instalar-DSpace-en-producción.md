@@ -30,9 +30,11 @@ apt-get install maven ant git
 ### Crear usuario DSpace
 ```bash
 mkdir /var/dspace
-useradd --home-dir /var/dspace --shell /bin/bash dspace
+useradd --home-dir /var/dspace dspace
 chown dspace.dspace /var/dspace -R
 ```
+
+> Nota: agregar `--shell /bin/bash` para que el usuario accede por bash.
 
 ## Configuración de la Base de Datos
 ### Lado del servidor
