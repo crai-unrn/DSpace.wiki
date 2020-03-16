@@ -21,6 +21,8 @@ apt-get install postgresql postgresql-contrib
 
 > NOTA: puede agregarse la opción `--no-install-recommends` ya que, por defecto, Ubuntu instala paquetes recomendados pero no sugeridos. De esta forma, sólo se instalan las dependencias principales.
 
+> **[!] Importante [!]**: si al ejecutar el comando `psql --version` sale un error con el mensaje `perl: warning: Setting locale failed`, se debe ejecutar el comando `dpkg-reconfigure locales` para instalar los lenguajes faltantes.
+
 ## Crear el usuario dspace
 Iniciar sesión con el usuario postgres
 
