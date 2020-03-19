@@ -28,7 +28,9 @@ sudo service tomcat8 stop
 **2**- Editar los parámetros de inicio por defecto de Tomcat para el *grupo* y *usuario*
 ```bash
 sudo nano /etc/default/tomcat8
+
 #Editar variable TOMCAT8_USER=user_dspace
+
 #Editar variable TOMCAT8_GROUP=user_dspace
 ```
 **3**- Cambiar el grupo y/o usuario donde corresponda
