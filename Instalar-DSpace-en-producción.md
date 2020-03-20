@@ -150,7 +150,7 @@ mvn clean package
 
 ```bash
 cd /var/dspace/source/dspace/target/dspace-installer
-ant update
+ant fresh_install
 ```
 
 ### Deploy de las aplicaciones web de DSpace
