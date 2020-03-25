@@ -43,4 +43,53 @@ Por otro lado, [AdopOpenJDK](https://adoptopenjdk.net/about.html) es un reposito
 
 Fuente: <https://installvirtual.com/install-java-8-on-debian-10-buster/>
 
+AdoptOpenJDK Releases: <https://adoptopenjdk.net/releases.html>
+
 ### Apache Maven
+Para esta sección se utilizó Apache Maven 3.6.3
+
+1. Descargar Apache Maven
+    ```bash
+    wget https://apache.dattatec.com/maven/maven-3/3.6.3/source/apache-maven-3.6.3-src.tar.gz
+   ```
+
+2. Descomprimir el archivo
+    ```bash
+    sudo tar -xf apache-maven-3.6.3-src.tar.gz  -C /usr/local
+    ```
+
+3. Para tener más control sobre las versiones y actualizaciones de Maven, crearemos un enlace simbólico maven que apuntará al directorio de instalación de Maven
+    ```bash
+    sudo ln -s /usr/local/apache-maven-3.6.0 /usr/local/maven
+    ```
+
+4. Variables de entorno
+    Crear un nuevo archivo llamado maven.sh dentro del directorio `/etc/profile.d/`.
+
+    ```bash
+    sudo nano /etc/profile.d/maven.sh
+    ```
+
+    y agregar lo siguiente
+    ```bash
+    # Siguiendo el ejemplo anterior de JDK 8
+    export JAVA_HOME=/usr/lib/jvm/[java_version]
+    export M2_HOME=/usr/local/maven
+    export MAVEN_HOME=/usr/local/maven
+    export PATH=${M2_HOME}/bin:${PATH}
+    ```
+
+    Por último, cargar las variables de entorno (deberá hacerse para cada usuario del sistema)
+    ```bash
+    source /etc/profile.d/maven.sh
+    ```
+
+5. Verificar
+
+    ```bash
+    mvn -version
+    ```
+
+Fuente: <https://linuxize.com/post/how-to-install-apache-maven-on-ubuntu-18-04/>
+
+Download Maven: <http://maven.apache.org/download.cgi>
