@@ -3,6 +3,7 @@ A veces es necesario instalar dependencias manualmente, ya sea porque genera con
 ## Índice
 - [Java Development Kit 8](#jdk-8)
 - [Apache Maven](#apache-maven)
+- [Apache Ant](#apache-ant)
 
 ## JDK 8
 Java Development Kit (JDK) es un entorno de desarrollo de software utilizado para desarrollar aplicaciones y applets de Java. Incluye el Java Runtime Environment (JRE), un intérprete/cargador (java), un compilador (javac), un archivador (jar), un generador de documentación (Javadoc) y otras herramientas necesarias en el desarrollo de Java.
@@ -58,7 +59,7 @@ Para esta sección se utilizó Apache Maven 3.6.3
     sudo tar -xf apache-maven-3.6.3-src.tar.gz  -C /usr/local
     ```
 
-3. Para tener más control sobre las versiones y actualizaciones de Maven, crearemos un enlace simbólico maven que apuntará al directorio de instalación de Maven
+3. Para tener más control sobre las versiones y actualizaciones de Maven, crearemos un enlace simbólico que apunte al directorio de instalación
     ```bash
     sudo ln -s /usr/local/apache-maven-3.6.0 /usr/local/maven
     ```
@@ -93,3 +94,49 @@ Para esta sección se utilizó Apache Maven 3.6.3
 Fuente: <https://linuxize.com/post/how-to-install-apache-maven-on-ubuntu-18-04/>
 
 Download Maven: <http://maven.apache.org/download.cgi>
+
+### Apache Ant
+Para esta sección se utilizó Apache Ant 1.10.7
+
+1. Descargar Apache Ant
+    ```bash
+    wget https://apache.dattatec.com//ant/binaries/apache-ant-1.10.7-bin.tar.gz
+   ```
+
+2. Descomprimir el archivo
+    ```bash
+    sudo tar -xf apache-ant-1.10.7-bin.tar.gz  -C /usr/local
+    ```
+
+3. Para tener más control sobre las versiones y actualizaciones de Ant, crearemos un enlace simbólico que apunte al directorio de instalación
+    ```bash
+    sudo ln -s /usr/local/apache-ant-1.10.7 /usr/local/ant
+    ```
+
+4. Variables de entorno
+    Crear un nuevo archivo llamado ant.sh dentro del directorio `/etc/profile.d/`.
+
+    ```bash
+    sudo nano /etc/profile.d/ant.sh
+    ```
+
+    y agregar lo siguiente
+    ```bash
+    export ANT_HOME=/usr/local/ant
+    export PATH=${ANT_HOME}/bin:${PATH}
+    ```
+
+    Por último, cargar las variables de entorno (deberá hacerse para cada usuario del sistema)
+    ```bash
+    source /etc/profile.d/ant.sh
+    ```
+
+5. Verificar
+
+    ```bash
+    ant -version
+    ```
+
+Fuente: <https://medium.com/@girishkr/install-apache-ant-1-10-on-ubuntu-16-04-7e249765e1bc>
+
+Download Ant: <https://ant.apache.org/bindownload.cgi>
