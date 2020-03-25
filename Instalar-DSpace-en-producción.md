@@ -69,16 +69,16 @@ pg_dump -h [host] -U [username] [dbname]> [path to dump]/dumpfile.sql
 ```
 Ejemplo:
 ```bash
-pg_dump -U dspace dspace > dspace-2019-04-05.sql
+pg_dump -U dspace dspace -O -x > dspace-2019-04-05.sql
 ```
 
 **Para importar:***
 ```bash
-psql [dbname] < [path to dump]/dumpfile.sql
+psql -U [username] -W [dbname] < [path to dump]/dumpfile.sql
 ```
 Ejemplo:
 ```bash
-psql dspace < dspace-2019-04-05.sql
+psql -U dspace -W dspace < dspace-2019-04-05.sql
 ```
 
 #### Opción 2: moderada
