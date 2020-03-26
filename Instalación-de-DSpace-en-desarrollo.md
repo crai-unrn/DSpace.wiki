@@ -90,7 +90,7 @@ sudo useradd -r -m -U -d /opt/tomcat -s /bin/false tomcat
 ```sh
 cd /opt
 
-wget [https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.8/bin/apache-tomcat-9.0.8.tar.gz](https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.8/bin/apache-tomcat-9.0.8-deployer.tar.gz)
+wget https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.8/bin/apache-tomcat-9.0.8.tar.gz
 sudo tar xvzf apache-tomcat-9.0.8.tar.gz
 ```
 Renombrar el paquete a Tomcat
