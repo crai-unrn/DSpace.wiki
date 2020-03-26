@@ -23,11 +23,13 @@
 
 ```bash
 apt-get update && apt-get upgrade
-apt-get install openjdk-11-jdk
+apt-get install openjdk-8-jdk
 apt-get install maven ant git
 ```
 
 > **(!) Atención (!)**: Asegúrese de instalar el JDK y no solo el JRE. En este momento, DSpace requiere que se instale el JDK completo (Java Development Kit), en lugar de solo el JRE (Java Runtime Environment). Ver más en <https://wiki.lyrasis.org/display/DSDOC6x/Installing+DSpace#InstallingDSpace-JavaJDK7or8(OpenJDKorOracleJDK)>
+
+> Nota: Puede ser que el SO instale JDK 11También puede instalar las [librerías de forma manual](https://github.com/crai-unrn/DSpace/wiki/Instalar-librerias-manualmente#apache-ant)
 
 ### Crear usuario DSpace
 ```bash
