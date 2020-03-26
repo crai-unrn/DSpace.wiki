@@ -71,7 +71,7 @@ Para esta sección se utilizó Apache Maven 3.6.3
     sudo nano /etc/profile.d/maven.sh
     ```
 
-    y agregar lo siguiente
+    Agregar lo siguiente y guardar
     ```bash
     # Siguiendo el ejemplo anterior de JDK 8
     export JAVA_HOME=/usr/lib/jvm/[java_version]
@@ -82,7 +82,7 @@ Para esta sección se utilizó Apache Maven 3.6.3
 
     Por último, cargar las variables de entorno (deberá hacerse para cada usuario del sistema)
     ```bash
-    source /etc/profile.d/maven.sh
+    source /etc/profile
     ```
 
 5. Verificar
@@ -120,7 +120,7 @@ Para esta sección se utilizó Apache Ant 1.10.7
     sudo nano /etc/profile.d/ant.sh
     ```
 
-    y agregar lo siguiente
+    Agregar lo siguiente y guardar
     ```bash
     export ANT_HOME=/usr/local/ant
     export PATH=${ANT_HOME}/bin:${PATH}
@@ -128,7 +128,7 @@ Para esta sección se utilizó Apache Ant 1.10.7
 
     Por último, cargar las variables de entorno (deberá hacerse para cada usuario del sistema)
     ```bash
-    source /etc/profile.d/ant.sh
+    source /etc/profile
     ```
 
 5. Verificar
