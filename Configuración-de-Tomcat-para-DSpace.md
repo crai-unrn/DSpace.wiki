@@ -10,7 +10,10 @@ En la mayoría de los entornos de producción (y en algunos de desarrollo) insta
 ```bash
 sudo apt-get install tomcat8 -y
 ```
+
 > **NOTA:** en los siguientes ejemplos supondremos que la versión instalada de tomcat es `tomcat8`.
+
+> **[!] Importante [!]**: también puede instalar tomcat de forma manual siguiendo <https://github.com/crai-unrn/DSpace/wiki/Instalar-librerias-manualmente#tomcat-9>
 
 ### Configuración de usuario y grupo de tomcat
 
@@ -25,6 +28,7 @@ Para lograrlo deberemos ejecutar los siguientes comandos:
 ```bash
 sudo service tomcat8 stop
 ```
+
 **2**- Editar los parámetros de inicio por defecto de Tomcat para el *grupo* y *usuario*
 ```bash
 sudo nano /etc/default/tomcat8
@@ -33,6 +37,9 @@ sudo nano /etc/default/tomcat8
 
 #Editar variable TOMCAT8_GROUP=user_dspace
 ```
+
+> **[!] Importante [!]**: en tomcat9 habrá que cambiar el usuario y grupo en el archivo `/etc/systemd/system/tomcat.service`
+
 **3**- Cambiar el grupo y/o usuario donde corresponda
 > **(!) ATENCIÓN (!)**: antes de ejecutar cualquier de los siguientes archivos, hacer una **verificación** de cuáles archivos se modificarán quitando el parámetro `-exec`.
 
@@ -96,6 +103,7 @@ sudo chown user_dspace /var/lib/tomcat8/
 ```bash
 sudo nano /etc/default/tomcat8
 ```
+
 **2**- Cambiar opción [-Xmx128m](http://stackoverflow.com/a/14763095/3406552) por una mayor cantidad de memoria (por ejemplo -Xmx2048m) en la variable `JAVA_OPTS`.
 ```bash
 #Quedando por defecto de la siguiente manera
