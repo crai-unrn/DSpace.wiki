@@ -85,6 +85,8 @@ Actualizar todas las referencias al usuario:grupo **tomcat8:tomcat8** en las cro
 }
 ```
 
+> NOTA: asegurarse que el directorio de logs de catalina sea `/var/log/tomcat8/catalina.out` ya que si se instala manualmente cambia a `/opt/tomcat/logs/catalina.out`, por ejemplo.
+
 **5**- Reiniciamos Tomcat.
 ```bash
 sudo service tomcat8 start
