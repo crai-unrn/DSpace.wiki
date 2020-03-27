@@ -47,7 +47,7 @@ Fuente: <https://installvirtual.com/install-java-8-on-debian-10-buster/>
 
 AdoptOpenJDK Releases: <https://adoptopenjdk.net/releases.html>
 
-### Apache Maven
+## Apache Maven
 Para esta sección se utilizó Apache Maven 3.6.3
 
 1. Descargar Apache Maven
@@ -96,7 +96,7 @@ Fuente: <https://linuxize.com/post/how-to-install-apache-maven-on-ubuntu-18-04/>
 
 Download Maven: <http://maven.apache.org/download.cgi>
 
-### Apache Ant
+## Apache Ant
 Para esta sección se utilizó Apache Ant 1.10.7
 
 1. Descargar Apache Ant
