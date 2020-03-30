@@ -73,6 +73,40 @@ En el archivo creado, poner lo siguiente:
 </VirtualHost>
 ```
 
+> NOTA: si no funciona el conector AJP, se puede crear un `vhost` que no lo utilice. Para ello, comentar nuevamente a línea [Activar AJP Connector de Tomcat](#activar-ajp-connector-de-tomcat). Un ejemplo sería:
+
+```xml
+<VirtualHost *:80>
+  ServerAdmin root@localhost
+  ServerName rid.unrn.edu.ar
+  # Opcional
+  ServerAlias dspace.localhost
+
+  # Deshabilita el Forward Proxy
+  ProxyRequests Off
+
+  RewriteEngine On
+  RewriteRule ^/$ http://%{SERVER_NAME}/jspui [R]
+
+  ProxyRequests Off
+  ProxyPreserveHost On
+
+  ProxyPass /jspui http://170.210.45.108:8080/jspui/
+  ProxyPassReverse /jspui http://170.210.45.108:8080/jspui/
+
+  ProxyPass /oai http://170.210.45.108:8080/oai/
+  ProxyPassReverse /oai http://170.210.45.108:8080/oai/
+
+  ProxyPass /solr http://170.210.45.108:8080/solr/
+  ProxyPassReverse /solr http://170.210.45.108:8080/solr/
+
+  # Configuración de Apache HTTP Server Logging  
+  LogLevel warn
+  ErrorLog ${APACHE_LOG_DIR}/error-rid-unrn.log
+  CustomLog ${APACHE_LOG_DIR}/access-rid-unrn.log combined
+</VirtualHost>
+```
+
 * Ver archivo [vhost de CICBA](https://github.com/CICBA/DSpace/blob/master/dspace/config/vhost.conf)
 * Ver [documentación oficial de DSpace](https://wiki.lyrasis.org/display/DSDOC6x/Installing+DSpace#InstallingDSpace-UsingSSLonApacheHTTPDinfrontofTomcat(runningonports80and443)) sobre Apache Server
 
