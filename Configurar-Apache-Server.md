@@ -95,6 +95,7 @@ En el archivo creado, poner lo siguiente:
   # al construir la solicitud proxy para enviar al servidor de destino.
   ProxyPreserveHost On
 
+  # ProxyPass especifica el mapeo de peticiones entrantes al servidor backend
   ProxyPass /jspui http://170.210.45.108:8080/jspui/
   ProxyPassReverse /jspui http://170.210.45.108:8080/jspui/
 
