@@ -88,7 +88,11 @@ En el archivo creado, poner lo siguiente:
   RewriteEngine On
   RewriteRule ^/$ http://%{SERVER_NAME}/jspui [R]
 
+  # Deshabilita el Forward Proxy
   ProxyRequests Off
+
+  # Preserva el header original del navegador del cliente
+  # al construir la solicitud proxy para enviar al servidor de destino.
   ProxyPreserveHost On
 
   ProxyPass /jspui http://170.210.45.108:8080/jspui/
