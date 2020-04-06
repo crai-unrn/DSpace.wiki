@@ -16,6 +16,7 @@
     - [Instalar Apache](#instalar-apache)
     - [Configurar Apache](#configurar-apache)
     - [Configurar SOLR para que sea accesible desde Apache](#configurar-solr-para-que-sea-accesible-desde-apache)
+    - [Configuración del contexto ROOT](#configuración-del-contexto-root)
     - [Activar módulo DEFLATE](#activar-módulo-deflate)
 
 ## Configuración del usuario y home de DSpace
@@ -236,6 +237,24 @@ Agregar al archivo [vhost de Apache](https://github.com/crai-unrn/DSpace/wiki/Co
     Allow from 10. 127.0
   </Location>
 </VirtualHost>
+```
+
+### Configuración del contexto ROOT
+Si en el apartado [Deploy de las aplicaciones web de DSpace](#deploy-de-las-aplicaciones-web-de-dspace) se define el contexto como ROOT (sea cuál sea la técnica utilizada), se deberá cambiar del archivo [vhost de Apache](https://github.com/crai-unrn/DSpace/wiki/Configurar-Apache-Server#crear-archivo-vhost-de-dspace)
+
+```bash
+  RewriteEngine On
+  RewriteRule ^/$ http://%{SERVER_NAME}/jspui [R] 
+```
+
+Por algo parecido a esto:
+
+```bash
+  # R: enviar una redirección HTTP al navegador
+  # NC: no distinguir entre mayúsculas y minúsculas
+  # L: si la regla coincide, no se procesarán más reglas
+  RewriteEngine On
+  RewriteRule (.*)/jspui/(.*) $1/$2 [R,L,NC]
 ```
 
 ### Activar módulo DEFLATE
