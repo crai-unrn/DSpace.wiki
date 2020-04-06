@@ -86,7 +86,7 @@ En el archivo creado, poner lo siguiente:
   ProxyRequests Off
 
   RewriteEngine On
-  RewriteRule ^/$ http://%{SERVER_NAME}/jspui [R]
+  RewriteRule ^/$ http://%{SERVER_NAME}/jspui [R]  
 
   # Deshabilita el Forward Proxy
   ProxyRequests Off
