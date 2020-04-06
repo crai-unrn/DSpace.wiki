@@ -4,11 +4,11 @@
 - [Configuración del usuario y home de DSpace](#Configuración-del-usuario-y-home-de-dspace)
 - [Configuración de la Base de Datos](#configuración-de-la-base-de-datos)
     - [Exportar e importar dump de base de datos](#exportar-e-importar-dump-de-base-de-datos)
-- [Configuración de Tomcat](#configuración-de-tomcat)
 - [Configuración del repositorio Git](#configuración-del-repositorio-git)
     - [Clonar el repositorio del RID](#clonar-el-repositorio-del-rid)
     - [Compilar el proyecto](#compilar-el-proyecto)
     - [Automatizar el proceso de compilación](#automatizar-el-proceso-de-compilación)
+- [Configuración de Tomcat](#configuración-de-tomcat)
     - [Deploy de las aplicaciones web de DSpace](#deploy-de-las-aplicaciones-web-de-dspace)
         - [Técnica A](#técnica-a)
         - [Técnica B](#técnica-b)
@@ -125,9 +125,6 @@ createdb dspace
 psql -h localhost -U dspace -d dspace -f dumpfile.sql
 ```
 
-## Configuración de Tomcat
-Para instalar y configurar Apache Tocamt leer la documentación [Configuración de Tomcat para DSpace](https://github.com/crai-unrn/DSpace/wiki/Configuraci%C3%B3n-de-Tomcat-para-DSpace)
-
 ## Configuración del repositorio Git
 Todas las configuraciones de este apartado deberán realizarse con el usuario [dspace], creado en el apartado [Configuración del usuario y home de DSpace](#Configuración-del-usuario-y-home-de-dspace)
 
@@ -155,6 +152,9 @@ mvn clean package
 cd /var/dspace/source/dspace/target/dspace-installer
 ant fresh_install
 ```
+
+## Configuración de Tomcat
+Para instalar y configurar Apache Tocamt leer la documentación [Configuración de Tomcat para DSpace](https://github.com/crai-unrn/DSpace/wiki/Configuraci%C3%B3n-de-Tomcat-para-DSpace)
 
 ### Deploy de las aplicaciones web de DSpace
 Existen dos tecnicas u opciones para que tomcat encuentre las aplicaciones web de nuestro DSpace:
