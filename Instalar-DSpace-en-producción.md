@@ -240,7 +240,7 @@ Agregar al archivo [vhost de Apache](https://github.com/crai-unrn/DSpace/wiki/Co
 ```
 
 ### Configuración del contexto ROOT
-Si en el apartado [Deploy de las aplicaciones web de DSpace](#deploy-de-las-aplicaciones-web-de-dspace) se define el contexto como ROOT (sea cuál sea la técnica utilizada), se deberá cambiar del archivo [vhost de Apache](https://github.com/crai-unrn/DSpace/wiki/Configurar-Apache-Server#crear-archivo-vhost-de-dspace)
+Si en el apartado [Deploy de las aplicaciones web de DSpace](#deploy-de-las-aplicaciones-web-de-dspace) se define el contexto como ROOT (sea cuál sea la técnica utilizada), se deberá cambiar del archivo [vhost de Apache](https://github.com/crai-unrn/DSpace/wiki/Configurar-Apache-Server#crear-archivo-vhost-de-dspace) la siguiente sección:
 
 ```bash
   RewriteEngine On
