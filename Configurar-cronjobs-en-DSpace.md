@@ -3,7 +3,7 @@ Dentro de las tareas de línea de comandos, existen un conjunto de ellas que nec
 
 ### Cronjob de tareas programadas de DSpace `dspace-config`
 
-Basados en los archivos de cronjobs de [Scheduled Tasks via Cron](https://wiki.lyrasis.org/display/DSDOC5x/Scheduled+Tasks+via+Cron) y del [archivo del repositorio CICBA](https://github.com/CICBA/DSpace/blob/master/dspace/config/cron.d-dspace)
+Basados en los archivos de cronjobs de [Scheduled Tasks via Cron](https://wiki.lyrasis.org/display/DSDOC6x/Scheduled+Tasks+via+Cron) y del [archivo del repositorio CICBA](https://github.com/CICBA/DSpace/blob/master/dspace/config/cron.d-dspace)
 
 ```bash
 # /etc/cron.d/dspace-config: crontab fragment for dspace
