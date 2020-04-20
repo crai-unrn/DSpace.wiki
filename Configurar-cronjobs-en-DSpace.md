@@ -2,6 +2,9 @@
 Dentro de las tareas de línea de comandos, existen un conjunto de ellas que necesitan ejecutarse frecuentemente a través del uso de [cronjobs](https://en.wikipedia.org/wiki/Cron#Overview). En sistemas basados en Debian, existen [configuraciones de cronjobs a distintos niveles](https://debian-administration.org/article/56/Command_scheduling_with_cron), pero en particular, nuestras configuraciones de cronjobs las tendremos _centralizadas_ en archivos bajo el directorio `/etc/cron.d/`.
 
 ### Cronjob de tareas programadas de DSpace `dspace-config`
+
+Basados en los archivos de cronjobs de [Scheduled Tasks via Cron](https://wiki.lyrasis.org/display/DSDOC5x/Scheduled+Tasks+via+Cron) y del [archivo del repositorio CICBA](https://github.com/CICBA/DSpace/blob/master/dspace/config/cron.d-dspace)
+
 ```bash
 # /etc/cron.d/dspace-config: crontab fragment for dspace
 # Edit this file to introduce tasks to be run by cron.
