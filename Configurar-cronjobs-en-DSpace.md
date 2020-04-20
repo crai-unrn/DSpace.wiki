@@ -132,3 +132,12 @@ GEOLITEv2_LICENSE_KEY=XXX-YYY-ZZZ
 # NOTE: This is scheduled here for 2:00AM so that it happens *after* the daily cleaning & re-optimization of this index.
 0 2 1 1 *	dspace	$DSPACE/bin/dspace stats-util -s
 ```
+
+Algunas de las tareas ejecutadas desde las cronjobs son las siguientes:
+- `/bin/dspace generate-sitemaps`: a través de este comando actualizamos el arbol de páginas o [sitemap](https://wiki.lyrasis.org/display/DSDOC6x/Installing+DSpace#InstallingDSpace-GoogleandHTMLsitemaps) de nuestro sitio para favorecer una mejor indexación del sitio por parte de los motores de búsqueda como Google, Bing, DuckDuckGo, etc.
+- `/bin/dspace index-discovery`: a través de este comando se actualiza el índice de búsqueda ('search') con los últimos cambios sobre los DSpaceObjects en el repositorio.
+- `/bin/dspace index-discovery -o`: a través de este comando se optimiza el índice de búsqueda.
+- `/bin/dspace sub-daily`: a través de este comando se realiza el envío de emails a los usuarios suscriptos a una colección o comunidad.
+- `/bin/dspace oai import`: a través de este comando se actualiza el índice SOLR utilzado por la aplicación OAI 2.1 ('oai') con los últimos cambios sobre los DSpaceObjects en el repositorio.
+
+Para más información ver <https://wiki.lyrasis.org/display/DSDOC6x/Command+Line+Operations>
