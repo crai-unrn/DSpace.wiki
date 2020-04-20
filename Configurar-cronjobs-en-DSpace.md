@@ -144,7 +144,7 @@ Para más información ver <https://wiki.lyrasis.org/display/DSDOC6x/Command+Lin
 
 ### Validar sintaxis de cronjobs
 
-Para validar las sintaxis de las cronjobs de forma inmediata, podemos utilizar una herramienta llamada chkcrontab. Ej
+Para validar las sintaxis de las cronjobs de forma inmediata, podemos utilizar una herramienta llamada [chkcrontab](https://pypi.org/project/chkcrontab/). Ej:
 
 ```bash
 ./chkcrontab /etc/cron.d/cron_file
