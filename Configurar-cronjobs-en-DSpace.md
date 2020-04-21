@@ -61,6 +61,10 @@ DATESTR=date +%Y-%m-%d_%H%M
 10 5 * * *	root	{ echo "Realizo backup del core search a las $($DATESTR)"; wget -q -O - "http://$SOLR_SERVER/search/replication?command=backup&location=$DSPACE_BACKUP_DIR/solr/search/&numberToKeep=3"; }>> $DSPACE_INSTALL_DIR/log/solr-backups.log
 ```
 
+Tareas a hacer:
+* Crear el archivo do_pgdump.sh con los comandos para generar el dump de la base de datos.
+* Ver tema de Assetstore. En el ejemplo del CICBA utilizan rsync.
+
 ### Cronjob de tareas programadas de DSpace `dspace-config`
 
 Basados en los archivos de cronjobs de [Scheduled Tasks via Cron](https://wiki.lyrasis.org/display/DSDOC6x/Scheduled+Tasks+via+Cron) y del [archivo del repositorio CICBA](https://github.com/CICBA/DSpace/blob/master/dspace/config/cron.d-dspace)
