@@ -24,6 +24,7 @@
  * [Crear página estática en el RID UNRN con JSPUI](https://github.com/crai-unrn/DSpace/wiki/Crear-p%C3%A1gina-est%C3%A1tica-en-el-RID-UNRN-con-JSPUI)
  * [Configurar MATOMO Traking para LA Referencia](https://github.com/crai-unrn/DSpace/wiki/Configurar-MATOMO-Traking-para-LA-Referencia)
  * [Implementar Recaptcha v2 en JSPUI](https://github.com/crai-unrn/DSpace/wiki/Implementar-Recaptcha-v2-en-JSPUI)
+ * [Crear un STEP de Submission con JSPUI](https://github.com/crai-unrn/DSpace/wiki/Crear-un-STEP-de-Submission-con-JSPUI)
 
 **DSpace 5.4 (Versión vieja del RID)**
  * [Configuración de Apache con LAMP](https://github.com/crai-unrn/DSpace/wiki/Configuraci%C3%B3n-de-Apache-con-LAMP)
