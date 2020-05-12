@@ -92,8 +92,11 @@ String buttonPressed = UIUtil.getSubmitButton(request, AbstractProcessingStep.NE
 
 ### Ejemplo
 Puede ver un ejemplo de la implementación de un Step con JSPUI en lo siguientes archivos:
-- Clase Step:
-- Clase JSPStep:
-- Vista JSP:
+- Clase Step: [RIDCCLicenseStep.java](https://github.com/crai-unrn/DSpace/blob/master-unrn2/dspace/modules/jspui/src/main/java/org/dspace/submit/step/RIDCCLicenseStep.java)
+- Clase JSPStep: [JSPRIDCCLicenseStep.java](https://github.com/crai-unrn/DSpace/blob/master-unrn2/dspace/modules/jspui/src/main/java/org/dspace/app/webui/submit/step/JSPRIDCCLicenseStep.java)
+- Vista JSP: [rid-license-step.jsp](https://github.com/crai-unrn/DSpace/blob/master-unrn2/dspace/modules/jspui/src/main/webapp/submit/rid-license-step.jsp)
+- Archivo que se mostrará en el Step _Verify_: [review-rid-license-step.jsp](https://github.com/crai-unrn/DSpace/blob/master-unrn2/dspace/modules/jspui/src/main/webapp/submit/review-rid-license-step.jsp)
 
-Este ejemplo crea un Step para seleccionar una licencia Creative Commons a través de preguntas. De la misma manera, utliza el tipo, esquema y calificador de las propiedades de CC del archivo `dspace.cfg`.
+- Archivo de Submission: [item-submission.xml](https://github.com/crai-unrn/DSpace/blob/master-unrn2/dspace/config/item-submission.xml)
+
+Este ejemplo crea un Step para seleccionar una licencia Creative Commons a través de preguntas. De la misma manera, utliza el tipo, esquema y calificador de las propiedades de CC del archivo [dspace.cfg](https://github.com/crai-unrn/DSpace/blob/master-unrn2/dspace/config/dspace.cfg#L822).
