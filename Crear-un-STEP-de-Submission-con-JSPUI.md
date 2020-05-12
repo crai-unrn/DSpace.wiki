@@ -69,21 +69,21 @@ Una vez que se completa el procesamiento posterior, y la clase JSPStepManager de
 
 
 #### Funciones importantes
-**JSPStepManager.getLastJSPDisplayed**
+##### JSPStepManager.getLastJSPDisplayed
 Esta función recupera la ruta del JSP que acaba de enviar su formulario a esta clase (por ejemplo, `/submit/sample-step.jsp`, en este caso)
 
 ```java
 String lastJSPDisplayed = JSPStepManager.getLastJSPDisplayed(request);
 ```
 
-**SampleStep.getCurrentPage**
+##### SampleStep.getCurrentPage
 Esta función recupera el número de la página actual dentro de este paso. Puede ayudar a determinar de qué página acaba de llegar el usuario, así como a determinar qué JSP cargar en `doPreProcessing()`
 
 ```java
 int currentPageNum = SampleStep.getCurrentPage(request);
 ```
 
-**UIUtil.getSubmitButton**
+##### UIUtil.getSubmitButton
 Esta función devuelve el NOMBRE del botón que el usuario acaba de presionar para enviar el formulario. Por defecto se determina que se presiona el botón "Siguiente". Requiere que use las constantes AbstractProcessingStep.PREVIOUS_BUTTON, AbstractProcessingStep.NEXT_BUTTON y AbstractProcessingStep.CANCEL_BUTTON en sus JSP.
 
 ```java
