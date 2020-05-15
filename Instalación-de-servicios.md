@@ -6,6 +6,8 @@ Un ​ sistema de detección de intrusiones (IDS) es un programa de detección d
 
 Por otro lado, [Fail2Ban](https://www.fail2ban.org/wiki/index.php/Main_Page) es un IPS que protege a los servidores de ataques por fuerza bruta. Opera monitoreando distintos archivos de logs (p.e. de apache, de intentos de conexiones), y es usado más comúnmente para bloquear direcciones de IP (actualizando el firewall, típicamente utilizando ​ iptables​ ) que pertenecen a hosts que intentan violar la seguridad del sistema.
 
+### IPS: fail2ban
+
 Instalar fail2ban
 
 ```sh
@@ -46,4 +48,39 @@ Para consultar las IP’s bloqueadas por fail2ban
 
 ```sh
 iptables -L -n
+```
+
+### IDS: tripwire
+Tripwire es un sistema de detección de intrusiones (IDS), de código abierto y totalmente gratuita, que brinda la posibilidad de monitorear y alertar sobre cualquier cambio no deseado que se efectúe en los archivos en el sistema operativo, incluidos los archivos del sitio web.
+
+> **(!) Atención (!)**: sector en construcción
+
+## Monitoreo: Watchdogs
+Un watchdog en términos informáticos es un servicio que monitorea el comportamiento "normal" en un sistema y, si detecta una falla, realiza acciones preventivas o correctivas, según pueda con el fin de recuperar la operación normal.
+
+El protocolo simple de administración de red o SNMP (del inglés Simple Network Management Protocol) es uno de los protocolos más utilizados para monitorear de forma remota los servidores de diversos dispositivos. Al usar SNMP, la estación de administración puede recopilar información, configurar dispositivos, servidores, enrutadores e impresoras. Por lo general, el agente administrado informa sobre: ​​uso del espacio en disco, tráfico de red, fallas ocurridas (falla del ventilador, falla de hardware, desconexión del cable). Otra característica útil de algunos agentes es la capacidad de monitorear varios aspectos del host, enviar trampas si se cumplen condiciones específicas o generar un indicador de error para varios aspectos monitoreados del host.
+SNMP se puede utilizar para realizar comprobaciones simples en un servidor que ejecuta el agente net-snmp, como probar si un proceso está activo y ejecutar los comandos apropiados para corregir un posible error, sin utilizar un proceso de vigilancia complicado. La buena noticia es que el proceso de vigilancia puede ejecutarse en una máquina diferente.
+SNMP es una herramienta diseñada para la gestión y supervisión de dispositivos de red.
+
+Instalar el paquete snmpd
+
+```sh
+apt install snmpd
+```
+
+Configurar el archivo `/etc/snmp/snmpd.conf` modificando los siguientes campos:
+
+> (buscar por separado y modificar los siguientes atributos)
+
+```sh
+agentAddress   udp:161
+rocommunity    unrn-netdev
+sysLocation    Belgrano 526, Viedma, Rio Negro, Argentina
+sysContact     Soporte <soporte@unrn.edu.ar>
+```
+
+Reiniciar el servicio
+
+```sh
+service snmpd restart
 ```
