@@ -134,4 +134,4 @@ log4j.appender.A1.MaxFileSize=20M
 log4j.appender.A1.MaxBackupIndex=5
 ```
 
-Para más información ver commit c3508c85bd1d48eb6531b0c0e80d9fb1424bd628
+Para más información ver commit [Deshabilita rotación de log4j de DSpace](https://github.com/crai-unrn/DSpace/commit/c3508c85bd1d48eb6531b0c0e80d9fb1424bd628)
