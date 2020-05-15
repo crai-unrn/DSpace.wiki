@@ -13,6 +13,7 @@
  * [Instalar librerias manualmente](https://github.com/crai-unrn/DSpace/wiki/Instalar-librerias-manualmente)
  * [Configurar cronjobs en DSpace](https://github.com/crai-unrn/DSpace/wiki/Configurar-cronjobs-en-DSpace)
  * [Monitoreo](https://github.com/crai-unrn/DSpace/wiki/Monitoreo)
+ * [Rotación de logs](https://github.com/crai-unrn/DSpace/wiki/Rotaci%C3%B3n-de-logs)
 
 **Migración de DSpace 5.4 a 6.3**
  * [Requerimientos previos](https://github.com/crai-unrn/DSpace/wiki/Requisitos-m%C3%ADnimos-e-informaci%C3%B3n-antes-de-migrar)
