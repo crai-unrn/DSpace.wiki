@@ -1,4 +1,3 @@
-# Monitoreo
 ## Monitoreo: Prevención/Detección de intrusiones
 Un ​ sistema de detección de intrusiones (IDS) es un programa de detección de accesos no autorizados a un computador o a una red, es decir cuando la violación a la seguridad ya fue explotada. Un ​ sistema de prevención de intrusos ​ (IPS) es un software que ejerce el control de acceso en una red informática para proteger a los sistemas computacionales de ataques y abusos.
 
@@ -58,8 +57,9 @@ Tripwire es un sistema de detección de intrusiones (IDS), de código abierto y 
 ## Monitoreo: Watchdogs
 Un watchdog en términos informáticos es un servicio que monitorea el comportamiento "normal" en un sistema y, si detecta una falla, realiza acciones preventivas o correctivas, según pueda con el fin de recuperar la operación normal.
 
+### Watchdog: SNMP
 El protocolo simple de administración de red o SNMP (del inglés Simple Network Management Protocol) es uno de los protocolos más utilizados para monitorear de forma remota los servidores de diversos dispositivos. Al usar SNMP, la estación de administración puede recopilar información, configurar dispositivos, servidores, enrutadores e impresoras. Por lo general, el agente administrado informa sobre: ​​uso del espacio en disco, tráfico de red, fallas ocurridas (falla del ventilador, falla de hardware, desconexión del cable). Otra característica útil de algunos agentes es la capacidad de monitorear varios aspectos del host, enviar trampas si se cumplen condiciones específicas o generar un indicador de error para varios aspectos monitoreados del host.
-SNMP se puede utilizar para realizar comprobaciones simples en un servidor que ejecuta el agente net-snmp, como probar si un proceso está activo y ejecutar los comandos apropiados para corregir un posible error, sin utilizar un proceso de vigilancia complicado. La buena noticia es que el proceso de vigilancia puede ejecutarse en una máquina diferente.
+SNMP se puede utilizar para realizar comprobaciones simples en un servidor que ejecuta el agente net-snmp, como probar si un proceso está activo y ejecutar los comandos apropiados para corregir un posible error, sin utilizar un proceso de vigilancia complicado. La buena noticia es que este watchlog puede ejecutarse en una máquina diferente.
 SNMP es una herramienta diseñada para la gestión y supervisión de dispositivos de red.
 
 Instalar el paquete snmpd
@@ -84,3 +84,10 @@ Reiniciar el servicio
 ```sh
 service snmpd restart
 ```
+
+### Observium: herramienta gráfica de monitorización
+La información recopilada mediante SNMP se puede poner en buenos gráficos con herramientas como [Cacti](https://www.cacti.net/), o se puede utilizar para alarmas con herramientas de monitoreo como [Nagios](https://www.nagios.org/).
+
+La [Universidad Nacional de Rio Negro](https://www.unrn.edu.ar/) utiliza [Observium](https://www.observium.org/) para realizar estos monitoreos. **Observium** es una plataforma de monitoreo de redes de descubrimiento automático de bajo mantenimiento que admite una amplia gama de tipos de dispositivos, plataformas y sistemas operativos, incluídos Cisco, Windows, Linux, HP, Juniper, Dell, FreeBSD, Brocade, Netscaler, NetApp y muchos más. Observium se enfoca en proporcionar una interfaz hermosa, poderosa pero simple e intuitiva para el estado y la salud de la red. Observium utiliza SNMP y [Collectd](https://collectd.org/) como herramientas de recopilación de estadísticas.
+
+[imagen de observium]
