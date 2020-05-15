@@ -135,3 +135,36 @@ log4j.appender.A1.MaxBackupIndex=5
 ```
 
 Para más información ver commit [Deshabilita rotación de log4j de DSpace](https://github.com/crai-unrn/DSpace/commit/c3508c85bd1d48eb6531b0c0e80d9fb1424bd628)
+
+### Configurar logrotate para DSpace
+Crear el archivo `dspace` en `/etc/logrtotate.d/` que contenga lo siguiente:
+
+```sh
+# DSpace LogRotate configuration (copy to /etc/logrotate.d/dspace)
+/var/dspace/install/log/checker.log
+/var/dspace/install/log/cocoon.log
+/var/dspace/install/log/solr.log
+{
+  missingok
+  notifempty
+  weekly
+  size 100M
+  rotate 5
+  copytruncate
+  compress
+  delaycompress
+}
+
+/var/dspace/install/log/dspace.log {
+  copytruncate
+  daily
+  size 100M
+  rotate 9999999999999999
+  
+  dateext
+  dateformat .%Y-%m-%d
+  dateyesterday
+  compress
+  olddir /var/dspace/backups/old-logs
+}
+```
