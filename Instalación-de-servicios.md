@@ -1,0 +1,5 @@
+# Monitoreo
+## Monitoreo: Prevención/Detección de intrusiones
+Un ​ sistema de detección de intrusiones (IDS) es un programa de detección de accesos no autorizados a un computador o a una red, es decir cuando la violación a la seguridad ya fue explotada. Un ​ sistema de prevención de intrusos ​ (IPS) es un software que ejerce el control de acceso en una red informática para proteger a los sistemas computacionales de ataques y abusos.
+[Snort](https://www.snort.org/) es un IDS que implementa un motor de detección de ataques y escaneo de puertos. Permite registrar, alertar y responder ante cualquier anomalía previamente definida.
+Por otro lado, [Fail2Ban](https://www.fail2ban.org/wiki/index.php/Main_Page) es un IPS que protege a los servidores de ataques por fuerza bruta. Opera monitoreando distintos archivos de logs (p.e. de apache, de intentos de conexiones), y es usado más comúnmente para bloquear direcciones de IP (actualizando el firewall, típicamente utilizando ​ iptables​ ) que pertenecen a hosts que intentan violar la seguridad del sistema.
