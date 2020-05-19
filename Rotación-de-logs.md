@@ -73,8 +73,6 @@ Por defecto, logrotate configura la rotación de log de Tomcat en `/etc/logrotat
 Dependiendo donde se instale tomcat, el archivo de logrotate debería quedar de la siguiente forma:
 
 ```sh
-/opt/tomcat/logs/*.log
-/opt/tomcat/logs/*.txt
 /opt/tomcat/logs/catalina.out {
   copytruncate
   weekly
@@ -85,7 +83,9 @@ Dependiendo donde se instale tomcat, el archivo de logrotate debería quedar de 
   create 640 dspace adm
 }
 
-/opt/tomcat/logs/localhost_access_log.*.txt {
+/opt/tomcat/logs/localhost*.txt
+/opt/tomcat/logs/localhost.log
+/opt/tomcat/logs/catalina.log {
   daily
   compress
   rotate 30
