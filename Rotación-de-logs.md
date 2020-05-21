@@ -85,7 +85,24 @@ Dependiendo donde se instale tomcat, el archivo de logrotate debería quedar de 
 
 /opt/tomcat/logs/localhost*.txt
 /opt/tomcat/logs/localhost.log
-/opt/tomcat/logs/catalina.log {
+/opt/tomcat/logs/catalina.log
+/opt/tomcat/logs/host-manager.log
+/opt/tomcat/logs/manager.log {
+  daily
+  compress
+  rotate 30
+  delaycompress
+  missingok
+  notifempty
+  create 640 dspace adm
+}
+```
+
+La segunda sección del logrotate de tomcat se puede resumir en:
+
+```sh
+/opt/tomcat/logs/*.txt
+/opt/tomcat/logs/*.log {
   daily
   compress
   rotate 30
