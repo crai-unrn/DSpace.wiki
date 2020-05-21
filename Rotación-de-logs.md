@@ -11,6 +11,13 @@ Rotar los archivos puede implicar:
 
 Mediante logrotate se pueden realizar rotaciones de forma automática a partir de la validación periódica de condiciones sobre los archivos de logs y de acciones específicas de rotación. En `/etc/logrotate.conf` se encuentra la configuración general del programa y en `/etc/logrotate.d/*` están las configuraciones de revisión y rotación para cada aplicación monitoreada.
 
+Índice
+* [Logs: Apache2](#logs-apache2)
+* [Logs: Apache Tomcat](#logs-apache-tomcat)
+* [Logs: DSpace](#logs-dSpace)
+    * [Deshabilitar la rotación log4j](#deshabilitar-la-rotación-log4j)
+    * [Configurar logrotate para DSpace](#configurar-logrotate-para-dSpace)
+
 ## Logs: Apache2
 Al instalar Apache2, logrotate configura la siguiente regla de rotación que viene por defecto con Apache en `/etc/logrotate.d/apache2`
 
