@@ -63,6 +63,7 @@ DATESTR=date +%Y-%m-%d_%H%M
 
 **Extras**
 - Ver archivo do_pgdump.sh con los comandos para generar el dump de la base de datos en [Backups: Base de datos](https://github.com/crai-unrn/DSpace/issues/74)
+- Ver crontab de SOLR en [Backups: Solr (core 'statistics')](https://github.com/crai-unrn/DSpace/issues/75)
 
 ### Cronjob de tareas programadas de DSpace `dspace-config`
 
