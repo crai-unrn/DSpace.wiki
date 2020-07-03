@@ -23,6 +23,16 @@ Para comprobar la información se revisará la tabla **community2collection**
 
 ```sql
 SELECT *
-FROM public.community2collection
-WHERE community_id = '2e141b5f-42ff-46e8-a657-e4c163932c81';
+FROM community2collection
+WHERE community_id = COMMUNITY_ORIGIN_ID AND collection_id = COLECCTION_ID;
 ```
+
+### Paso 3: Mover la colección
+
+```sql
+UPDATE community2collection
+SET community_id = COMMUNITY_DESTINY_ID
+WHERE collection_id = COLECCTION_ID and community_id = COMMUNITY_ORIGIN_ID;
+```
+
+> **[!] Importante [!]**: Al realizar este paso, tanto el handle como el ID de la colección cambiarán
