@@ -28,6 +28,7 @@
  * [Configurar MATOMO Traking para LA Referencia](https://github.com/crai-unrn/DSpace/wiki/Configurar-MATOMO-Traking-para-LA-Referencia)
  * [Implementar Recaptcha v2 en JSPUI](https://github.com/crai-unrn/DSpace/wiki/Implementar-Recaptcha-v2-en-JSPUI)
  * [Crear un STEP de Submission con JSPUI](https://github.com/crai-unrn/DSpace/wiki/Crear-un-STEP-de-Submission-con-JSPUI)
+ * [Mover colecciones y comunidades en DSpace 6.3](https://github.com/crai-unrn/DSpace/wiki/Mover-colecciones-y-comunidades-en-DSpace-6.3)
 
 **DSpace 5.4 (Versión vieja del RID)**
  * [Configuración de Apache con LAMP](https://github.com/crai-unrn/DSpace/wiki/Configuraci%C3%B3n-de-Apache-con-LAMP)
