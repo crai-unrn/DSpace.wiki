@@ -36,3 +36,6 @@ WHERE collection_id = COLECCTION_ID and community_id = COMMUNITY_ORIGIN_ID;
 ```
 
 > **[!] Importante [!]**: Al realizar este paso, tanto el handle como el ID de la colección cambiarán
+
+## Mover una comunidad a otra
+TODO
