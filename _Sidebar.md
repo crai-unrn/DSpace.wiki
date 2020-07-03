@@ -16,10 +16,6 @@
  * [Rotación de logs](https://github.com/crai-unrn/DSpace/wiki/Rotaci%C3%B3n-de-logs)
  * [Políticas de seguridad](https://github.com/crai-unrn/DSpace/wiki/Pol%C3%ADticas-de-seguridad)
 
-**Migración de DSpace 5.4 a 6.3**
- * [Requerimientos previos](https://github.com/crai-unrn/DSpace/wiki/Requisitos-m%C3%ADnimos-e-informaci%C3%B3n-antes-de-migrar)
- * [Pasos para migrar a DSpace 6.3](https://github.com/crai-unrn/DSpace/wiki/Pasos-para-migrar-a-DSpace-6.3)
-
 **Tutoriales de DSpace**
  * [Configurar Google Analytics en DSpace](https://github.com/crai-unrn/DSpace/wiki/Configurar-Google-Analytics-en-DSpace)
  * [Configurar Altmetrics en DSpace con JSPUI](https://github.com/crai-unrn/DSpace/wiki/Configurar-Altmetrics-en-DSpace-con-JSPUI)
@@ -29,6 +25,10 @@
  * [Implementar Recaptcha v2 en JSPUI](https://github.com/crai-unrn/DSpace/wiki/Implementar-Recaptcha-v2-en-JSPUI)
  * [Crear un STEP de Submission con JSPUI](https://github.com/crai-unrn/DSpace/wiki/Crear-un-STEP-de-Submission-con-JSPUI)
  * [Mover colecciones y comunidades en DSpace 6.3](https://github.com/crai-unrn/DSpace/wiki/Mover-colecciones-y-comunidades-en-DSpace-6.3)
+
+**Migración de DSpace 5.4 a 6.3**
+ * [Requerimientos previos](https://github.com/crai-unrn/DSpace/wiki/Requisitos-m%C3%ADnimos-e-informaci%C3%B3n-antes-de-migrar)
+ * [Pasos para migrar a DSpace 6.3](https://github.com/crai-unrn/DSpace/wiki/Pasos-para-migrar-a-DSpace-6.3)
 
 **DSpace 5.4 (Versión vieja del RID)**
  * [Configuración de Apache con LAMP](https://github.com/crai-unrn/DSpace/wiki/Configuraci%C3%B3n-de-Apache-con-LAMP)
