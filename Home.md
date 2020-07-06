@@ -9,7 +9,7 @@ RID-UNRN está basado en los fundamentos filosóficos del acceso abierto y promu
 
 El RID-UNRN adhiere a la Iniciativa de Acceso Abierto, que sustenta el principio de la libre disposición de la información.
 <p align="center">
-<img src="https://rid.unrn.edu.ar/jspui/image/logo-acceso-abierto.jpeg" alt="Acceso Abierto">
+<img src="https://i0.wp.com/www.infotecarios.com/wp-content/uploads/open_access.png" alt="Acceso Abierto">
 </p>
 
 > El RID-UNRN pertene al Centro de Recursos para el Aprendizaje y la Investigación (CRAI). El CRAI, creado en el año 2018, es una interfaz única de acceso que integra y articula los principales recursos de información generados y gestionados por la Universidad. Es un espacio virtual cuyo objetivo es concentrar, difundir y poner en acceso la totalidad de servicios bibliográficos, respondiendo a los ejes principales de docencia e investigación. URL: https://crai.unrn.edu.ar/
