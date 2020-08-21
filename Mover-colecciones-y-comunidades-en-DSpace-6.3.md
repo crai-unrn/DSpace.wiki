@@ -8,6 +8,7 @@
 - Hacer un backup de la base de datos antes de realizar cualquier acción
 - Utilizar el usuario `postgres` del sistema donde esta alojado el repositorio
 - Reparar los índices de DSpace una vez terminada la operación (opcional)
+- Ver el script <https://gist.github.com/alanorth/392c4660e8b022d99dfa>
 
 ## Mover colección de una comunidad a otra
 Existen dos vías para realizar esta acción. La primera consiste en crear una colección en la comunidad destino, mover sus items e eliminar la colección vieja. Este paso se puede realizar a través de la UI de DSpace. Sin embargo, es tedioso y lento de hacer.
