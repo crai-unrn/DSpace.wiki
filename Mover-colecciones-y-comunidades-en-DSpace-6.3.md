@@ -85,7 +85,9 @@ select * from handle where handle = $HANDLE;
 
 ### Paso 2: Comprobar conexiones entre comunidades
 
-Para comprobar la información se revisará la tabla **community2collection**. Esta tabla contiene las relaciones entre las comunidades. Es decir, es posible obtener si una comunidad es padre o hija de otra comunidad. Las comunidades principales no tienen padres, es decir son huerfanas, y aparecen nunca como `child_comm_id` dentro de esta tabla.
+Para comprobar la información se revisará la tabla **community2collection**. Esta tabla contiene las relaciones entre las comunidades. Es decir, es posible saber si una comunidad es padre o hija de otra comunidad. Las comunidades principales no tienen padres, es decir son huerfanas, y no aparecen nunca como `child_comm_id` dentro de esta tabla.
+
+Si una comunidad no aparece en esta tabla significa que es una comunidad principal y que no cuenta con subcomunidades. Por otro lado, puede tener colecciones y dichas relaciones aparece en la tabla `community2collection` 
 
 ```sql
 SELECT *
