@@ -25,7 +25,7 @@ Para buscar los ids de la colección y las comunidades afectadas (oringen y dest
 select * from handle where handle = $HANDLE;
 ```
 
-> Cambiar la variable `$HANDLE` por el handle de la colección o comunidad a buscar
+> Cambiar la variable `$HANDLE` por el handle de la colección o comunidad a buscar. El handle se escribe entre comillas simples.
 
 ### Paso 2: Comprobar los IDs
 A modo informativo:
