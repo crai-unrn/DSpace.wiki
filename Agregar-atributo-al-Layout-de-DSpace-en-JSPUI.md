@@ -120,3 +120,7 @@ Y lo utilizamos para gererar o no el jumbotron
 ```
 
 > En el caso anterior propuse 3 formas de utilizar la variable subtitle. Por defecto, la variable subtitle será "off" y no generará el jumbotron. Por otro lado, si seteamos la variable con el texto "on", el jumbotron se generará únicamente con el título de la página de la comunidad. Por último, si seteamos la variable con cualquier otro texto (diferente a "off" y "on"), el jumbotron se generará con un título y un subtítulo.
+
+### Ejemplo completo
+
+Se puede ver el ejemplo completo en el PR <https://github.com/crai-unrn/DSpace/pull/125>
