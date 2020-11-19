@@ -26,6 +26,7 @@
  * [Crear un STEP de Submission con JSPUI](https://github.com/crai-unrn/DSpace/wiki/Crear-un-STEP-de-Submission-con-JSPUI)
  * [Mover colecciones y comunidades en DSpace 6.3](https://github.com/crai-unrn/DSpace/wiki/Mover-colecciones-y-comunidades-en-DSpace-6.3)
  * [Agregar atributo al Layout de DSpace en JSPUI](https://github.com/crai-unrn/DSpace/wiki/Agregar-atributo-al-Layout-de-DSpace-en-JSPUI)
+ * [Estadísticas SOLR del Home del Administrador](https://github.com/crai-unrn/DSpace/wiki/Estad%C3%ADsticas-SOLR-del-Home-del-Administrador)
 
 **Migración de DSpace 5.4 a 6.3**
  * [Requerimientos previos](https://github.com/crai-unrn/DSpace/wiki/Requisitos-m%C3%ADnimos-e-informaci%C3%B3n-antes-de-migrar)
