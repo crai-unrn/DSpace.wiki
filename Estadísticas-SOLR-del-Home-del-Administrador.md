@@ -12,6 +12,8 @@ Más información en <https://wiki.lyrasis.org/display/DSDOC6x/Command+Line+Oper
 ### Activar las estadísticas
 DSpace compila estadísticas a través de un conjunto de aplicaciones de línea de comandos en `installer/bin/dspace. Es decir, no es posible ver las estadísticas hasta que se ejecute el comando correcto. Para realizar esta tarea de forma regular es necesaria la creación de un cronjob.
 
+El archivo de configuración, para los comandos de las estadísticas, es [dstat.cfg](https://github.com/crai-unrn/DSpace/blob/master-unrn2/dspace/config/dstat.cfg). Acá se puede configurar el mes y año de inicio de las estadísticas, el tipo de recursos, si mostrar o no el mail de los usuarios, los reportes requeridos, entre otras cosas.
+
 #### Comandos de SOLR
 Los comandos deben ejecutarse en un orden preestablecido. En primer lugar, y por única vez, deben ejecutarse los siguientes comandos:
 
