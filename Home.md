@@ -16,14 +16,14 @@ El RID-UNRN adhiere a la Iniciativa de Acceso Abierto, que sustenta el principio
 
 #### Organización del RID-UNRN
 Su contenido está organizado en comunidades y colecciones, según la tipología, origen y objeto de los documentos:
+  * Actividades artísticas y culturales
+  * Artículos de revista
   * Congresos y jornadas
   * Datos primarios
-  * Investigación
-  * Libros
-  * Multimedia
   * Digesto universitario
-  * Recursos Digitales Accesibles
-  * Recursos y Materiales Educativos
-  * Revistas Científicas
-  * Sinfónica
+  * Documentos institucionales e informes
+  * Editorial UNRN
+  * Libros
+  * Oficina de Aseguramiento de la Calidad (OAC)
+  * Recursos y materiales educativos
   * Tesis y Trabajos Finales
