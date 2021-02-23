@@ -26,7 +26,7 @@ Realizar una copia de seguridad completa del sistema que incluya:
   * `[dspace]/solr/statistics`
 
 ### 2. Actualizar los requisitos del servidor
-Como se mencionó anteriormente, DSpace 6.3 cuenta con requisitos mínimos de sistema. Ver sección [Requisitos mínimos para migrar a DSpace 6.3](https://github.com/crai-unrn/DSpace/wiki/Requisitos-m%C3%ADnimos-e-informaci%C3%B3n-antes-de-migrar).
+Como se mencionó anteriormente, DSpace 6.3 cuenta con requisitos mínimos de sistema. Ver sección [Requisitos mínimos para migrar a DSpace 6.3](https://github.com/crai-unrn/DSpace/wiki/Requisitos-m%C3%ADnimos-e-informaci%C3%B3n-antes-de-migrar#requisitos-m%C3%ADnimos-para-migrar-a-dspace-63).
 
 ### 3. Asegurarse de que la base de datos sea compatible
 PostgreSQL 9.4 o superior (con la extensión [pgcrypto](https://www.postgresql.org/docs/9.4/pgcrypto.html) instalada).
