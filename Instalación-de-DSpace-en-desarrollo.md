@@ -254,4 +254,9 @@ Fuente: https://serverfault.com/questions/418072/error-starting-solr-in-tomcat
 7. Ir a la carpeta C:/dspace/webapps, copiar los archivos y pegarlos en la carpeta C:\Program Files\Apache Software Foundation\Tomcat\webapps
 8. Ir a la carpeta C:/dspace/bin y ejecutar el comando "dspace create-administrator". Esto permitirá crear un usuarios administrador del sistema.
 
+### en el IDE
+9.  ejecutar el compilador maven de java Estando en la ruta: <ruta_del_proyecto>/DSpace: "mvn clean package"
+10. Dirigirse a la carpeta <ruta_del_proyecto>\DSpace\dspace\target\dspace-installer y ejecutar el siguiente comando: "ant update"
+     
+
 Fuente: https://wiki.duraspace.org/display/DSPACE/Installing+DSpace+on+Windows
