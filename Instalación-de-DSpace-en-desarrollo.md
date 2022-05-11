@@ -242,13 +242,17 @@ Fuente: https://serverfault.com/questions/418072/error-starting-solr-in-tomcat
 ### Base de datos (LOCAL)
 1. Iniciar cliente de postgreSQL.
 2. Crear una base de datos mediante la consola ingresando el siguiente comando:
-   createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
-
+  ```sh
+  createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
+  ```
 3. Crear un usuario mediante la consola ingresando el siguiente comando:
+  ```sh
   createuser --username=postgres --no-superuser --pwprompt dspace
-
+  ```
 4. Una vez creada la base vacia, solicitar un dump de la bd de preprod o produccion y mediante consola ingresar el siguiente comando:
+  ```sh
   psql -h localhost -U dspace -d dspace -f [path_dump]\[name_dump].sql
+  ```
 
 ### Una vez instalado todo:
 1. Iniciar cmder
